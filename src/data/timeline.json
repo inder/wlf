@@ -5,7 +5,9 @@
     "date": "1997",
     "date_precision": "year",
     "event": "Steve Witkoff founds The Witkoff Group, building the real estate empire that later entangles with Trump diplomacy",
-    "source_ids": ["src-wikipedia-witkoff"]
+    "source_ids": [
+      "src-wikipedia-witkoff"
+    ]
   },
   {
     "id": "t-02",
@@ -13,7 +15,9 @@
     "date": "2017",
     "date_precision": "year",
     "event": "Corey Caplan co-founds Dolomite, the DeFi lending platform he later uses to funnel $75M from WLF depositors",
-    "source_ids": ["src-coindesk-dolomite"]
+    "source_ids": [
+      "src-coindesk-dolomite"
+    ]
   },
   {
     "id": "t-03",
@@ -21,7 +25,9 @@
     "date": "2017",
     "date_precision": "year",
     "event": "Justin Sun founds TRON blockchain — later integrated with WLF's USD1 stablecoin after his $75M investment",
-    "source_ids": ["src-wikipedia-sun"]
+    "source_ids": [
+      "src-wikipedia-sun"
+    ]
   },
   {
     "id": "t-04",
@@ -29,7 +35,9 @@
     "date": "2018",
     "date_precision": "year",
     "event": "Sandy Peng serves as director of Emerdata Limited, the Cambridge Analytica successor — later becomes WLF advisor",
-    "source_ids": ["src-newstracs-emerdata"]
+    "source_ids": [
+      "src-newstracs-emerdata"
+    ]
   },
   {
     "id": "t-05",
@@ -37,7 +45,9 @@
     "date": "2023",
     "date_precision": "year",
     "event": "Chase Herro and Zak Folkman co-found Dough Finance — hacked for $2.1M, code later stolen for WLF",
-    "source_ids": ["src-coindesk-hack"]
+    "source_ids": [
+      "src-coindesk-hack"
+    ]
   },
   {
     "id": "t-06",
@@ -45,7 +55,9 @@
     "date": "2024",
     "date_precision": "year",
     "event": "World Liberty Financial launches. Trump named 'Chief Crypto Advocate.' Family controls 75% of governance tokens via DT Marks DEFI LLC",
-    "source_ids": ["src-wikipedia-wlf"]
+    "source_ids": [
+      "src-wikipedia-wlf"
+    ]
   },
   {
     "id": "t-07",
@@ -53,7 +65,9 @@
     "date": "2024",
     "date_precision": "year",
     "event": "Donald Trump designated Chief Crypto Advocate of WLF — the sitting President's family now runs a crypto exchange",
-    "source_ids": ["src-wikipedia-wlf"]
+    "source_ids": [
+      "src-wikipedia-wlf"
+    ]
   },
   {
     "id": "t-08",
@@ -61,7 +75,10 @@
     "date": "2024-09-03",
     "date_precision": "day",
     "event": "NYT/CoinDesk investigate WLF founders — expose Herro's criminal record, Folkman's pickup-artist past, Dough Finance hack",
-    "source_ids": ["src-nyt-crypto-punks", "src-coindesk-hack"]
+    "source_ids": [
+      "src-nyt-crypto-punks",
+      "src-coindesk-hack"
+    ]
   },
   {
     "id": "t-09",
@@ -69,7 +86,10 @@
     "date": "2024",
     "date_precision": "year",
     "event": "Justin Sun invests $75M+ in WLF tokens — becomes largest external investor. His SEC fraud case is still pending",
-    "source_ids": ["src-wikipedia-sun", "src-wikipedia-wlf"]
+    "source_ids": [
+      "src-wikipedia-sun",
+      "src-wikipedia-wlf"
+    ]
   },
   {
     "id": "t-10",
@@ -77,7 +97,9 @@
     "date": "2024-12-15",
     "date_precision": "day",
     "event": "Zach Witkoff names newborn son 'Don James' after Donald Trump — the loyalty signal before the inauguration payoff",
-    "source_ids": ["src-forward-witkoff-baby"]
+    "source_ids": [
+      "src-forward-witkoff-baby"
+    ]
   },
   {
     "id": "t-11",
@@ -85,7 +107,10 @@
     "date": "2025-01",
     "date_precision": "month",
     "event": "Sheikh Tahnoun secretly buys 49% of WLF for $500M via Aryam Investment — signed days before inauguration. $187M goes to Trump entities",
-    "source_ids": ["src-wsj-spy-sheikh", "src-cnbc-spy-sheikh"]
+    "source_ids": [
+      "src-wsj-spy-sheikh",
+      "src-cnbc-spy-sheikh"
+    ]
   },
   {
     "id": "t-12",
@@ -93,7 +118,9 @@
     "date": "2025-01-20",
     "date_precision": "day",
     "event": "Trump inaugurated as 47th President. Appoints Steve Witkoff as Special Envoy to the Middle East — WLF co-founder now negotiates with WLF's investors",
-    "source_ids": ["src-wikipedia-witkoff"]
+    "source_ids": [
+      "src-wikipedia-witkoff"
+    ]
   },
   {
     "id": "t-13",
@@ -101,15 +128,21 @@
     "date": "2025-01",
     "date_precision": "month",
     "event": "Steve Witkoff becomes US envoy without divesting from WLF or Witkoff Group. $31M from Tahnoun deal flows to Witkoff entities",
-    "source_ids": ["src-wsj-spy-sheikh", "src-forbes-witkoff-enriched"]
+    "source_ids": [
+      "src-wsj-spy-sheikh",
+      "src-forbes-witkoff-enriched"
+    ]
   },
   {
     "id": "t-14",
     "entity_id": "e-sun",
     "date": "2025-02",
     "date_precision": "month",
-    "event": "SEC quietly drops civil fraud case against Justin Sun — one month after Trump takes office, after Sun's $75M WLF investment",
-    "source_ids": ["src-wikipedia-sun"]
+    "event": "SEC pauses its civil fraud case against Justin Sun — one month after Trump takes office and after Sun's $75M WLF purchase",
+    "source_ids": [
+      "src-wikipedia-sun",
+      "src-bloomberg-sec-sun"
+    ]
   },
   {
     "id": "t-15",
@@ -117,47 +150,63 @@
     "date": "2025",
     "date_precision": "year",
     "event": "WLF integrates USD1 stablecoin into TRON — Sun's own blockchain. Advisor's platform adopted, creating circular value flows",
-    "source_ids": ["src-wikipedia-wlf"]
+    "source_ids": [
+      "src-wikipedia-wlf"
+    ]
   },
   {
     "id": "t-16",
     "entity_id": "o-mgx",
     "date": "2025",
     "date_precision": "year",
-    "event": "Tahnoun's MGX uses $2B in WLF's USD1 stablecoin for Binance deal — UAE state money laundered through Trump's crypto platform",
-    "source_ids": ["src-wsj-spy-sheikh"]
+    "event": "Tahnoun's MGX settles its $2B Binance investment in WLF's USD1 stablecoin — instantly making USD1 one of the largest stablecoins",
+    "source_ids": [
+      "src-wsj-spy-sheikh"
+    ]
   },
   {
     "id": "t-17",
     "entity_id": "c-uae",
-    "date": "2025",
-    "date_precision": "year",
-    "event": "Trump admin approves giving UAE access to 500,000 advanced AI chips/year — months after Tahnoun's secret $500M WLF purchase",
-    "source_ids": ["src-wsj-spy-sheikh"]
+    "date": "2025-11-19",
+    "date_precision": "day",
+    "event": "Commerce approves up to 35,000 advanced AI chips for G42, the UAE firm chaired by Tahnoun — ten months after his secret $500M WLF purchase",
+    "source_ids": [
+      "src-commerce-chips",
+      "src-wsj-spy-sheikh"
+    ]
   },
   {
     "id": "t-18",
     "entity_id": "o-wlf",
-    "date": "2025",
-    "date_precision": "year",
-    "event": "WLF partners with AB DAO, whose flagship project involves individuals later sanctioned for human trafficking ties",
-    "source_ids": ["src-coindesk-sanctions"]
+    "date": "2025-11",
+    "date_precision": "month",
+    "event": "WLF launches a USD1 partnership with AB, whose resort's controlling shareholder and GM had been sanctioned weeks earlier as Prince Group affiliates",
+    "source_ids": [
+      "src-coindesk-sanctions",
+      "src-senate-ab-letter"
+    ]
   },
   {
     "id": "t-19",
     "entity_id": "e-zanker",
-    "date": "2025",
-    "date_precision": "year",
-    "event": "$TRUMP memecoin launches — Fight Fight Fight LLC + CIC Digital hold 80% of tokens. Generates $350M in fees",
-    "source_ids": ["src-wikipedia-trump-coin", "src-theblock-zanker"]
+    "date": "2025-01-17",
+    "date_precision": "day",
+    "event": "$TRUMP memecoin launches three days before the inauguration — Fight Fight Fight LLC + CIC Digital hold 80% of tokens",
+    "source_ids": [
+      "src-wikipedia-trump-coin",
+      "src-theblock-zanker"
+    ]
   },
   {
     "id": "t-20",
     "entity_id": "c-pakistan",
-    "date": "2026-03",
-    "date_precision": "month",
-    "event": "Pakistan signs stablecoin deal with Zach Witkoff's company — envoy's son profits from countries his father negotiates with",
-    "source_ids": ["src-reuters-pakistan"]
+    "date": "2026-01-14",
+    "date_precision": "day",
+    "event": "Pakistan signs a USD1 memorandum with WLF affiliate SC Financial Technologies — signed by Zach Witkoff, son of Trump's envoy",
+    "source_ids": [
+      "src-reuters-pakistan",
+      "src-theblock-pakistan-mou"
+    ]
   },
   {
     "id": "t-21",
@@ -165,7 +214,9 @@
     "date": "2026-04-07",
     "date_precision": "day",
     "event": "AB DAO faces scrutiny — WLF partner linked to sanctioned Cambodian Prince Group human trafficking network",
-    "source_ids": ["src-coindesk-sanctions"]
+    "source_ids": [
+      "src-coindesk-sanctions"
+    ]
   },
   {
     "id": "t-22",
@@ -173,7 +224,9 @@
     "date": "2026-04-08",
     "date_precision": "day",
     "event": "Senate Banking Committee (Warren, Schiff, Blumenthal) sends inquiry letter to Fight Fight Fight LLC about $TRUMP memecoin",
-    "source_ids": ["src-senate-letter"]
+    "source_ids": [
+      "src-senate-letter"
+    ]
   },
   {
     "id": "t-23",
@@ -181,6 +234,360 @@
     "date": "2026-04-09",
     "date_precision": "day",
     "event": "WLF borrows $75M from Dolomite (CTO Caplan's own protocol) by pledging 5B WLFI tokens — drains USD1 pool, traps depositors. FTX comparisons emerge",
-    "source_ids": ["src-coindesk-dolomite", "src-gizmodo-ftx"]
+    "source_ids": [
+      "src-coindesk-dolomite",
+      "src-gizmodo-ftx"
+    ]
+  },
+  {
+    "id": "t-24",
+    "entity_id": "c-pakistan",
+    "date": "2025-04-26",
+    "date_precision": "day",
+    "event": "Pakistan Crypto Council signs a letter of intent with WLF in Islamabad",
+    "source_ids": [
+      "src-dawn-pakistan-loi"
+    ]
+  },
+  {
+    "id": "t-25",
+    "entity_id": "o-fff",
+    "date": "2025-05-22",
+    "date_precision": "day",
+    "event": "Trump hosts the top 220 $TRUMP holders at a dinner; Justin Sun is the top holder and most top wallets used offshore exchanges",
+    "source_ids": [
+      "src-fortune-dinner"
+    ]
+  },
+  {
+    "id": "t-26",
+    "entity_id": "o-aqua1",
+    "date": "2025-06",
+    "date_precision": "month",
+    "event": "Aqua 1 buys about $100M of WLFI — the NYT later reports its backer was investigated for money laundering and up to $75M went to a Trump company",
+    "source_ids": [
+      "src-theblock-aqua1"
+    ]
+  },
+  {
+    "id": "t-27",
+    "entity_id": "o-ai-financial",
+    "date": "2025-08-11",
+    "date_precision": "day",
+    "event": "ALT5 Sigma announces a $1.5B WLFI treasury; Zach Witkoff becomes chairman and Eric Trump joins the board",
+    "source_ids": [
+      "src-theblock-alt5"
+    ]
+  },
+  {
+    "id": "t-28",
+    "entity_id": "o-wlf",
+    "date": "2025-09-01",
+    "date_precision": "day",
+    "event": "WLFI begins trading and sets its all-time high near $0.33",
+    "source_ids": [
+      "src-theblock-crash",
+      "src-coindesk-crash"
+    ]
+  },
+  {
+    "id": "t-29",
+    "entity_id": "e-sun",
+    "date": "2025-09-04",
+    "date_precision": "day",
+    "event": "WLF blacklists Justin Sun's wallet, freezing his WLFI tokens",
+    "source_ids": [
+      "src-fortune-sun-freeze"
+    ]
+  },
+  {
+    "id": "t-30",
+    "entity_id": "e-cz",
+    "date": "2025-10-23",
+    "date_precision": "day",
+    "event": "Trump pardons Binance founder CZ — Binance had accepted USD1 for MGX's $2B investment",
+    "source_ids": [
+      "src-semafor-cz"
+    ]
+  },
+  {
+    "id": "t-31",
+    "entity_id": "e-donald-trump",
+    "date": "2026-01-20",
+    "date_precision": "day",
+    "event": "House Oversight Democrats report the Trump family made at least ~$2.25B from crypto, up to $9.72B including paper wealth",
+    "source_ids": [
+      "src-oversight-report"
+    ]
+  },
+  {
+    "id": "t-32",
+    "entity_id": "g-sec",
+    "date": "2026-03-05",
+    "date_precision": "day",
+    "event": "SEC dismisses its fraud case against Justin Sun; Rainberry pays a $10M penalty",
+    "source_ids": [
+      "src-sec-sun",
+      "src-bloomberg-sec-sun"
+    ]
+  },
+  {
+    "id": "t-33",
+    "entity_id": "o-wlf",
+    "date": "2026-04-10",
+    "date_precision": "day",
+    "event": "WLFI drops 12% to a record low after the team defends its Dolomite loan",
+    "source_ids": [
+      "src-coindesk-apr-low"
+    ]
+  },
+  {
+    "id": "t-34",
+    "entity_id": "o-wlf",
+    "date": "2026-04-15",
+    "date_precision": "day",
+    "event": "WLF proposes a vesting overhaul for 62.3B locked WLFI, burning up to 10% of insider allocations",
+    "source_ids": [
+      "src-theblock-vesting"
+    ]
+  },
+  {
+    "id": "t-35",
+    "entity_id": "e-sun",
+    "date": "2026-04-21",
+    "date_precision": "day",
+    "event": "Justin Sun sues WLF in federal court, alleging a hidden token freeze and extortion; WLF calls it meritless",
+    "source_ids": [
+      "src-sun-complaint",
+      "src-theblock-sun-suit"
+    ]
+  },
+  {
+    "id": "t-36",
+    "entity_id": "o-wlf",
+    "date": "2026-05-04",
+    "date_precision": "day",
+    "event": "WLF countersues Justin Sun for defamation in Miami-Dade court",
+    "source_ids": [
+      "src-fortune-countersuit"
+    ]
+  },
+  {
+    "id": "t-37",
+    "entity_id": "o-ab-dao",
+    "date": "2026-05-13",
+    "date_precision": "day",
+    "event": "Senators Warren and Reed ask Treasury and DOJ to investigate WLF's partnership with the sanctioned-linked AB venture",
+    "source_ids": [
+      "src-senate-ab-letter"
+    ]
+  },
+  {
+    "id": "t-38",
+    "entity_id": "c-uae",
+    "date": "2026-06-23",
+    "date_precision": "day",
+    "event": "Senate Democratic leaders call for hearings on the Trump family's crypto ties to Abu Dhabi",
+    "source_ids": [
+      "src-senate-hearings-letter"
+    ]
+  },
+  {
+    "id": "t-39",
+    "entity_id": "e-donald-trump",
+    "date": "2026-06-30",
+    "date_precision": "day",
+    "event": "Trump's 2025 financial disclosure reports $635M in $TRUMP royalties and $500M+ from WLF token sales — at least $1.2B in crypto income",
+    "source_ids": [
+      "src-aljazeera-oge",
+      "src-bloomberglaw-oge",
+      "src-cap-memo"
+    ]
+  },
+  {
+    "id": "t-40",
+    "entity_id": "c-uae",
+    "date": "2026-07-14",
+    "date_precision": "day",
+    "event": "BIS upgrades the UAE's export-control status, allowing license-free advanced-chip exports to approved entities",
+    "source_ids": [
+      "src-fedreg-uae"
+    ]
+  },
+  {
+    "id": "t-41",
+    "entity_id": "o-trump-media",
+    "date": "2026-08-07",
+    "date_precision": "day",
+    "event": "Trump Media and Crypto.com end their $6.42B CRO treasury deal",
+    "source_ids": [
+      "src-cryptonews-djt-cro"
+    ]
+  },
+  {
+    "id": "t-42",
+    "entity_id": "o-world-liberty-trust",
+    "date": "2026-08-14",
+    "date_precision": "day",
+    "event": "OCC grants World Liberty Trust preliminary conditional approval for a national trust bank to issue USD1",
+    "source_ids": [
+      "src-theblock-occ",
+      "src-bankingdive-occ"
+    ]
+  },
+  {
+    "id": "t-43",
+    "entity_id": "o-world-liberty-trust",
+    "date": "2026-08-15",
+    "date_precision": "day",
+    "event": "Warren and colleagues introduce the Ending Presidential Corruption in Banking Act to cancel the WLF charter",
+    "source_ids": [
+      "src-senate-epcba"
+    ]
+  },
+  {
+    "id": "t-44",
+    "entity_id": "e-steve-witkoff",
+    "date": "2026-09",
+    "date_precision": "month",
+    "event": "Witkoff's disclosure shows ~$107M in 2025 income from the entity that held his WLF stake; White House says he fully divested",
+    "source_ids": [
+      "src-gma-witkoff"
+    ]
+  },
+  {
+    "id": "t-45",
+    "entity_id": "e-donald-trump",
+    "date": "2026-09-15",
+    "date_precision": "day",
+    "event": "Senate CLARITY Act vote fails 49-50 amid a fight over ethics rules for the president's crypto profits",
+    "source_ids": [
+      "src-theblock-clarity"
+    ]
+  },
+  {
+    "id": "t-46",
+    "entity_id": "o-aqua1",
+    "date": "2026-09-15",
+    "date_precision": "day",
+    "event": "Warren asks Treasury and DOJ to investigate WLF over Aqua 1's $100M purchase",
+    "source_ids": [
+      "src-senate-aqua1-letter"
+    ]
+  },
+  {
+    "id": "t-47",
+    "entity_id": "e-melania-trump",
+    "date": "2026-09-29",
+    "date_precision": "day",
+    "event": "Federal judge dismisses the $LIBRA class action with prejudice, blocking a bid to add $MELANIA claims",
+    "source_ids": [
+      "src-cryptoslate-libra-dismissal"
+    ]
+  },
+  {
+    "id": "t-48",
+    "entity_id": "o-wlf",
+    "date": "2026-10-22",
+    "date_precision": "day",
+    "event": "Circle shareholder sues Trump, Witkoff and WLF under the Foreign Emoluments Clause over the UAE stake and MGX's USD1 deal",
+    "source_ids": [
+      "src-cryptobriefing-emoluments"
+    ]
+  },
+  {
+    "id": "t-49",
+    "entity_id": "o-wlf",
+    "date": "2026-11-03",
+    "date_precision": "day",
+    "event": "Democrats win both chambers of Congress in the midterms; WLFI and $TRUMP slide as investigations loom",
+    "source_ids": [
+      "src-opb-midterms",
+      "src-bankless-buyback",
+      "src-decrypt-trump-low"
+    ]
+  },
+  {
+    "id": "t-50",
+    "entity_id": "g-senate-psi",
+    "date": "2026-11-05",
+    "date_precision": "day",
+    "event": "Sen. Blumenthal sends records requests to WLF, Fight Fight Fight, Binance and Tether, with subpoenas possible after Jan 4, 2027",
+    "source_ids": [
+      "src-cointelegraph-psi"
+    ]
+  },
+  {
+    "id": "t-51",
+    "entity_id": "o-wlf",
+    "date": "2026-11-06",
+    "date_precision": "day",
+    "event": "WLF launches WLFI buybacks funded partly by USD1 reserve income; token down more than 60% year to date",
+    "source_ids": [
+      "src-bankless-buyback"
+    ]
+  },
+  {
+    "id": "t-52",
+    "entity_id": "e-don-jr",
+    "date": "2026-11-12",
+    "date_precision": "day",
+    "event": "Kalshi ends Donald Trump Jr.'s paid adviser role after his Polymarket investment",
+    "source_ids": [
+      "src-wjla-kalshi"
+    ]
+  },
+  {
+    "id": "t-53",
+    "entity_id": "o-fff",
+    "date": "2026-11-16",
+    "date_precision": "day",
+    "event": "Only 130 wallets qualify for the November $TRUMP dinner, holding $8.6M — 94% less than the first dinner",
+    "source_ids": [
+      "src-reuters-gala"
+    ]
+  },
+  {
+    "id": "t-54",
+    "entity_id": "o-fff",
+    "date": "2026-11-18",
+    "date_precision": "day",
+    "event": "$TRUMP hits a record low near $0.90, about 99% below its $73 peak",
+    "source_ids": [
+      "src-decrypt-trump-low"
+    ]
+  },
+  {
+    "id": "t-55",
+    "entity_id": "o-wlf",
+    "date": "2026-11-27",
+    "date_precision": "day",
+    "event": "WLF sells ~$20M of ETH at a ~$19.3M loss to prop up its Dolomite loan; overnight WLFI crashes 40% in 15 minutes on Binance",
+    "source_ids": [
+      "src-theblock-crash",
+      "src-coindesk-crash"
+    ]
+  },
+  {
+    "id": "t-56",
+    "entity_id": "o-wlf",
+    "date": "2026-11-28",
+    "date_precision": "day",
+    "event": "WLFI hits a record low of $0.0158 (down ~95% from peak); USD1 briefly depegs to $0.94; Trump family paper loss estimated at ~$480M",
+    "source_ids": [
+      "src-theblock-crash",
+      "src-247-trump-losses"
+    ]
+  },
+  {
+    "id": "t-57",
+    "entity_id": "e-sun",
+    "date": "2026-11-28",
+    "date_precision": "day",
+    "event": "Justin Sun calls the crash 'investor fraud' and urges exchanges to delist WLFI and USD1; WLF says no WLFI was sold",
+    "source_ids": [
+      "src-theblock-crash",
+      "src-coindesk-crash"
+    ]
   }
 ]

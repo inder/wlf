@@ -54,5 +54,21 @@
     "publisher": "CoinDesk",
     "date": "2025-05-09",
     "tier": "specialist"
+  },
+  {
+    "id": "ms-8",
+    "url": "https://cryptoslate.com/us-judge-kills-mileis-libra-memecoin-lawsuit/",
+    "title": "US judge kills Milei's LIBRA memecoin lawsuit",
+    "publisher": "CryptoSlate",
+    "date": "2026-10-03",
+    "tier": "specialist"
+  },
+  {
+    "id": "ms-9",
+    "url": "https://news.bloomberglaw.com/crypto/trump-reports-at-least-1-2-billion-in-2025-crypto-earnings-1",
+    "title": "Trump Reports at Least $1.2 Billion in 2025 Crypto Earnings",
+    "publisher": "Bloomberg Law",
+    "date": "2026-07-01",
+    "tier": "major_publication"
   }
 ]

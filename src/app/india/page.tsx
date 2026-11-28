@@ -98,7 +98,7 @@ const SLIDES: Slide[] = [
     subtitle: 'Real estate deals with the envoy\'s family',
     body: [
       'TLDR: An Indian developer structures a joint venture with Witkoff Group. The sons profit from the deal. The father — Trump\'s Middle East envoy — negotiates India policy. No crypto required.',
-      'Steve Witkoff is simultaneously Trump\'s Middle East envoy and WLF Co-Founder Emeritus. He has not divested. His sons Zach and Alex run WLF operations. When Steve negotiates with the UAE, he negotiates with WLF\'s 49% owner. Forbes reported in April 2026 that Witkoff "substantially enriched himself during his tenure."',
+      'Steve Witkoff is simultaneously Trump\'s Middle East envoy and WLF Co-Founder Emeritus. His 2025 disclosure shows ~$107M from the entity that held his WLF stake; the White House says he has since divested. His sons Zach and Alex run WLF operations. When Steve negotiates with the UAE, he negotiates with WLF\'s 49% owner. Forbes reported in April 2026 that Witkoff "substantially enriched himself during his tenure."',
       'The precedent exists. Pakistan owns the Roosevelt Hotel in Manhattan. Witkoff Group is redeveloping it. Pakistan signed a stablecoin deal with Zach Witkoff and got favorable tariff treatment. DLF, Godrej, or Lodha structures a comparable deal — luxury developments in Mumbai, Bangalore, Goa — and the channel opens. Classic real estate influence routed through the one family that connects Trump\'s diplomacy to his business.',
     ],
     stat: { value: '$623M', label: 'Witkoff Group\'s Park Lane Hotel sale to Qatar' },
@@ -168,7 +168,7 @@ const SLIDES: Slide[] = [
     subtitle: 'Shri Narendra Modi ji,',
     body: [
       'Bloomberg headlined the February 2026 India-US trade deal "Modi Loss, Trump Gain." India committed to $500 billion in purchases, abandoned Russian oil leverage, and accepted 18% tariffs. Pakistan — GDP one-tenth of India\'s — got comparable treatment through a stablecoin integration brokered by a 35-year-old named Bilal Bin Saqib.',
-      'The UAE transferred $500 million to Trump\'s personal crypto venture four days before inauguration. Within months, the administration approved 500,000 advanced AI chip exports to a UAE firm chaired by the same investor. Justin Sun invested $75 million. His SEC fraud charges were dropped. Sources: CNN, Wall Street Journal, Bloomberg, US Congressional Record.',
+      'The UAE transferred $500 million to Trump\'s personal crypto venture four days before inauguration. Within months, the administration approved exports of up to 35,000 advanced AI chips to a UAE firm chaired by the same investor. Justin Sun invested $75 million. His SEC fraud charges were dropped. Sources: CNN, Wall Street Journal, Bloomberg, US Congressional Record.',
       'India built UPI. India processes more digital transactions monthly than Europe and America combined. India has the infrastructure, the scale, and the leverage. India negotiated as though cryptocurrency did not exist and the President\'s family had no financial interests.',
       'WLF has created a parallel diplomatic channel where access is denominated in tokens, not treaties. Countries that understood this received measurably better outcomes. India did not.',
       'This is not an endorsement of corruption. It is a recognition that the rules changed and India did not adapt. The US Constitution\'s Emoluments Clause was designed to prevent this. It is being circumvented. Fixing that is America\'s problem. Responding to it is ours.',
