@@ -157,8 +157,8 @@
   {
     "id": "t-16",
     "entity_id": "o-mgx",
-    "date": "2025",
-    "date_precision": "year",
+    "date": "2025-05-01",
+    "date_precision": "day",
     "event": "Tahnoun's MGX settles its $2B Binance investment in WLF's USD1 stablecoin — instantly making USD1 one of the largest stablecoins",
     "source_ids": [
       "src-wsj-spy-sheikh"
@@ -223,7 +223,7 @@
     "entity_id": "o-fff",
     "date": "2026-04-08",
     "date_precision": "day",
-    "event": "Senate Banking Committee (Warren, Schiff, Blumenthal) sends inquiry letter to Fight Fight Fight LLC about $TRUMP memecoin",
+    "event": "Sens. Warren, Schiff and Blumenthal ask Fight Fight Fight LLC for records on its $TRUMP 'Crypto & Business Conference' at Mar-a-Lago",
     "source_ids": [
       "src-senate-letter"
     ]
@@ -254,7 +254,7 @@
     "entity_id": "o-fff",
     "date": "2025-05-22",
     "date_precision": "day",
-    "event": "Trump hosts the top 220 $TRUMP holders at a dinner; Justin Sun is the top holder and most top wallets used offshore exchanges",
+    "event": "Trump hosts the top 220 $TRUMP holders at a dinner; Justin Sun is the top holder, and 18 of the top 25 wallets had used Binance",
     "source_ids": [
       "src-fortune-dinner"
     ]
@@ -325,7 +325,7 @@
     "entity_id": "g-sec",
     "date": "2026-03-05",
     "date_precision": "day",
-    "event": "SEC dismisses its fraud case against Justin Sun; Rainberry pays a $10M penalty",
+    "event": "SEC moves to end its fraud case against Justin Sun: all claims against him dismissed with prejudice under a proposed judgment, Rainberry agrees to a $10M penalty (subject to court approval)",
     "source_ids": [
       "src-sec-sun",
       "src-bloomberg-sec-sun"
@@ -367,7 +367,7 @@
     "entity_id": "o-wlf",
     "date": "2026-05-04",
     "date_precision": "day",
-    "event": "WLF countersues Justin Sun for defamation in Miami-Dade court",
+    "event": "WLF files a defamation suit against Justin Sun in Miami-Dade circuit court",
     "source_ids": [
       "src-fortune-countersuit"
     ]
@@ -397,7 +397,7 @@
     "entity_id": "e-donald-trump",
     "date": "2026-06-30",
     "date_precision": "day",
-    "event": "Trump's 2025 financial disclosure reports $635M in $TRUMP royalties and $500M+ from WLF token sales — at least $1.2B in crypto income",
+    "event": "Trump's 2025 financial disclosure reports $635M in $TRUMP royalties and $500M+ from WLF token sales — about $1.4B in crypto income (Bloomberg, Al Jazeera; AP put it at ~$1.2B)",
     "source_ids": [
       "src-aljazeera-oge",
       "src-bloomberglaw-oge",
@@ -409,7 +409,7 @@
     "entity_id": "c-uae",
     "date": "2026-07-14",
     "date_precision": "day",
-    "event": "BIS upgrades the UAE's export-control status, allowing license-free advanced-chip exports to approved entities",
+    "event": "BIS rule (effective Jul 10, published Jul 14) upgrades the UAE's export-control status, allowing license-free advanced-chip exports to the UAE government and approved entities",
     "source_ids": [
       "src-fedreg-uae"
     ]
@@ -450,8 +450,9 @@
     "entity_id": "e-steve-witkoff",
     "date": "2026-09",
     "date_precision": "month",
-    "event": "Witkoff's disclosure shows ~$107M in 2025 income from the entity that held his WLF stake; White House says he fully divested",
+    "event": "Witkoff's disclosure shows $106.9M in 2025 distributions from the holding company that owns his WLF stake; the White House says he fully divested, but the filing still lists the WLF interest",
     "source_ids": [
+      "src-wh-witkoff-278e",
       "src-gma-witkoff"
     ]
   },
@@ -462,6 +463,7 @@
     "date_precision": "day",
     "event": "Senate CLARITY Act vote fails 49-50 amid a fight over ethics rules for the president's crypto profits",
     "source_ids": [
+      "src-senate-rollcall-clarity",
       "src-theblock-clarity"
     ]
   },
@@ -490,8 +492,9 @@
     "entity_id": "o-wlf",
     "date": "2026-10-22",
     "date_precision": "day",
-    "event": "Circle shareholder sues Trump, Witkoff and WLF under the Foreign Emoluments Clause over the UAE stake and MGX's USD1 deal",
+    "event": "Circle shareholder J. Benjamin Greenberg sues Trump, Witkoff and WLF entities under the Foreign Emoluments Clause (Greenberg v. Trump, D.D.C.) over the UAE stake and MGX's USD1 deal; Circle says it did not initiate or authorize the suit",
     "source_ids": [
+      "src-cnbc-emoluments",
       "src-cryptobriefing-emoluments"
     ]
   },
@@ -522,7 +525,7 @@
     "entity_id": "o-wlf",
     "date": "2026-11-06",
     "date_precision": "day",
-    "event": "WLF launches WLFI buybacks funded partly by USD1 reserve income; token down more than 60% year to date",
+    "event": "WLF launches WLFI buybacks, saying the initial allocation may include USD1 reserve fees (no amount or schedule given); token down more than 60% year to date",
     "source_ids": [
       "src-bankless-buyback"
     ]
@@ -550,9 +553,9 @@
   {
     "id": "t-54",
     "entity_id": "o-fff",
-    "date": "2026-11-18",
-    "date_precision": "day",
-    "event": "$TRUMP hits a record low near $0.90, about 99% below its $73 peak",
+    "date": "2026-11-15",
+    "date_precision": "approximate",
+    "event": "$TRUMP hits a then-record low near $0.90, about 99% below its $73 peak, after the midterms",
     "source_ids": [
       "src-decrypt-trump-low"
     ]
@@ -573,9 +576,10 @@
     "entity_id": "o-wlf",
     "date": "2026-11-28",
     "date_precision": "day",
-    "event": "WLFI hits a record low of $0.0158 (down ~95% from peak); USD1 briefly depegs to $0.94; Trump family paper loss estimated at ~$480M",
+    "event": "WLFI hits a record low near $0.015 (CoinGecko: $0.01519 at 4:44 PM PT, ~95% below its $0.33 peak); USD1 briefly trades at $0.94 on Binance; 24/7 Wall St. estimates a ~$480M one-day paper loss on the family's disclosed 22.5B WLFI",
     "source_ids": [
       "src-theblock-crash",
+      "src-coingecko-wlfi",
       "src-247-trump-losses"
     ]
   },
@@ -588,6 +592,26 @@
     "source_ids": [
       "src-theblock-crash",
       "src-coindesk-crash"
+    ]
+  },
+  {
+    "id": "t-58",
+    "entity_id": "o-fff",
+    "date": "2026-11-28",
+    "date_precision": "day",
+    "event": "$TRUMP sets a new all-time low of $0.729 (CoinGecko), about 99% below its $73.43 peak",
+    "source_ids": [
+      "src-coingecko-trump"
+    ]
+  },
+  {
+    "id": "t-59",
+    "entity_id": "e-donald-trump",
+    "date": "2026-06-09",
+    "date_precision": "day",
+    "event": "Reuters investigation: the Trump family made at least $2.3B from four crypto ventures, while outside investors lost about $2.3B (through April 2026)",
+    "source_ids": [
+      "src-gizmodo-reuters-23b"
     ]
   }
 ]

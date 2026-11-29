@@ -44,9 +44,9 @@
     "slug": "steve-witkoff",
     "name": "Steve Witkoff",
     "type": "person",
-    "bio": "New York real estate mogul who founded the Witkoff Group in 1997. Met Trump in 1986; longtime personal friend and business associate. Donated $2+ million to Trump's political action groups. Served as WLF's Co-Founder Emeritus while US Special Envoy. His 2025 financial disclosure shows about $107M in income from the entity that held his WLF stake, up from $34M; the White House says he has 'fully divested'. At least $31M of the Tahnoun deal's upfront payment went to Witkoff-linked entities. Forbes reported he 'substantially enriched himself' during his tenure.",
+    "bio": "New York real estate mogul who founded the Witkoff Group in 1997. Met Trump in 1986; longtime personal friend and business associate. Donated $2+ million to Trump's political action groups. Served as WLF's Co-Founder Emeritus while US Special Envoy. His 2026 financial disclosure shows $106.9M in 2025 distributions ($68.9M cash, $38.1M crypto) from Witkoff Holdings LLC, the holding company that owns his WLF and SC Financial Technologies interests; it does not say how much came from WLF itself. The White House says he has 'fully divested', but the filing still lists both interests under Witkoff Holdings. At least $31M of the Tahnoun deal's upfront payment went to Witkoff-linked entities. Forbes reported he 'substantially enriched himself' during his tenure.",
     "role": "Former Co-Founder Emeritus, WLF — US Special Envoy",
-    "one_liner": "Envoy reported ~$107M in 2025 from WLF-linked entity",
+    "one_liner": "Envoy took $107M from the holding company that owns his WLF stake",
     "photo_url": "/photos/steve-witkoff.jpg"
   },
   {
@@ -54,7 +54,7 @@
     "slug": "justin-sun",
     "name": "Justin Sun",
     "type": "person",
-    "bio": "Chinese-born founder of the TRON blockchain, now a citizen of St. Kitts and Nevis. Bought $75M of WLFI tokens ($30M in November 2024, more in January 2025) and became an adviser. The SEC paused its civil fraud case against him in February 2025, a month after Trump took office, and dismissed it on March 5, 2026 with a $10M penalty paid by Rainberry. WLF froze his tokens in September 2025; in April 2026 he sued WLF in federal court in San Francisco alleging a hidden blacklist and extortion, and WLF countersued for defamation. After the November 2026 crash he called on exchanges to delist WLFI and USD1, calling it 'investor fraud' (no evidence given). Former Grenada ambassador to the WTO.",
+    "bio": "Chinese-born founder of the TRON blockchain, now a citizen of St. Kitts and Nevis. Bought $75M of WLFI tokens ($30M in November 2024, more in January 2025) and became an adviser. The SEC paused its civil fraud case against him in February 2025, a month after Trump took office, and moved to dismiss it on March 5, 2026 under a proposed final judgment, subject to court approval, in which Rainberry agreed to a $10M penalty. WLF froze his tokens in September 2025; in April 2026 he sued WLF in federal court in San Francisco alleging a hidden blacklist and extortion, and WLF filed a separate defamation suit in Florida. After the November 2026 crash he called on exchanges to delist WLFI and USD1, calling it 'investor fraud' (no evidence given). Former Grenada ambassador to the WTO.",
     "role": "Early WLF backer and adviser — now suing WLF",
     "one_liner": "SEC case dropped; $75M WLF backer now alleges 'investor fraud'",
     "photo_url": "/photos/justin-sun.jpg"
@@ -84,7 +84,7 @@
     "slug": "bill-zanker",
     "name": "Bill Zanker",
     "type": "person",
-    "bio": "Operates Fight Fight Fight LLC, the entity that controls the $TRUMP memecoin. Longtime Trump business associate who co-wrote a book with Trump in 2008. Fight Fight Fight LLC and CIC Digital LLC (a Trump Organization affiliate) hold 80% of all $TRUMP tokens. Ran holder contests for a May 2025 dinner (top holder: Justin Sun), an April 2026 Mar-a-Lago event and a November 2026 dinner, for which only 130 wallets qualified. $TRUMP hit a record low near $0.90 in November 2026, about 99% below its $73 peak. Subject of Senate inquiry letters from Warren, Schiff, Blumenthal.",
+    "bio": "Operates Fight Fight Fight LLC, the entity that controls the $TRUMP memecoin. Longtime Trump business associate who co-wrote a book with Trump in 2008. Fight Fight Fight LLC and CIC Digital LLC (a Trump Organization affiliate) hold 80% of all $TRUMP tokens. Ran holder contests for a May 2025 dinner (top holder: Justin Sun), an April 2026 Mar-a-Lago event and a November 2026 dinner, for which only 130 wallets qualified. $TRUMP hit a record low of $0.729 on November 28, 2026, about 99% below its $73.43 peak. Subject of Senate inquiry letters from Warren, Schiff, Blumenthal.",
     "role": "Operator of $TRUMP coin — Fight Fight Fight LLC",
     "one_liner": "$TRUMP operator; dinners for top holders as token fell ~99%",
     "photo_url": null
@@ -187,7 +187,7 @@
     "slug": "world-liberty-financial",
     "name": "World Liberty Financial",
     "type": "organization",
-    "bio": "Trump family crypto venture launched in September 2024. Sells WLFI governance tokens and issues the USD1 stablecoin (about $4.5B in circulation in October 2026). A UAE vehicle linked to Sheikh Tahnoun bought 49% for $500M days before the 2025 inauguration. WLFI began trading September 1, 2025 at an all-time high near $0.33; on November 27–28, 2026 it crashed more than 50% to a record low of $0.0158 after WLF sold ~$20M of ETH to prop up a $75M loan on Dolomite, a protocol co-founded by its CTO. USD1 briefly fell to $0.94. Being sued by early backer Justin Sun; under Senate inquiry over the UAE stake, the sanctioned-network partnership and a $100M buyer tied to a money-laundering probe. Its trust bank received conditional OCC approval in August 2026.",
+    "bio": "Trump family crypto venture launched in September 2024. Sells WLFI governance tokens and issues the USD1 stablecoin (about $4.5B in circulation in October 2026). A UAE vehicle linked to Sheikh Tahnoun bought 49% for $500M days before the 2025 inauguration. WLFI began trading September 1, 2025 at an all-time high near $0.33; on November 27–28, 2026 it crashed more than 50%, hitting a record low near $0.015 after WLF sold ~$20M of ETH to prop up a $75M loan on Dolomite, a protocol co-founded by its CTO. USD1 briefly fell to $0.94. Being sued by early backer Justin Sun; under Senate inquiry over the UAE stake, the sanctioned-network partnership and a $100M buyer tied to a money-laundering probe. Its trust bank received conditional OCC approval in August 2026.",
     "role": "Trump Family Crypto Venture",
     "one_liner": "Trump crypto venture — WLFI down ~95% from peak after Nov 2026 crash"
   },
@@ -214,7 +214,7 @@
     "slug": "fight-fight-fight-llc",
     "name": "Fight Fight Fight LLC",
     "type": "company",
-    "bio": "Entity that controls the $TRUMP memecoin, operated by Bill Zanker. Along with CIC Digital LLC (Trump Organization affiliate), holds 80% of all $TRUMP tokens. Trump's 2025 financial disclosure shows CIC Digital received about $635M, almost all royalties from a license with 'Celebration Coins'. Ran holder dinners in May 2025, April 2026 and November 2026. Subject of Senate Banking letters (April 2026) and a Senate PSI records request (November 2026).",
+    "bio": "Entity that controls the $TRUMP memecoin, operated by Bill Zanker. Along with CIC Digital LLC (Trump Organization affiliate), holds 80% of all $TRUMP tokens. Trump's 2025 financial disclosure shows CIC Digital received about $635M, almost all royalties from a license with 'Celebration Coins'. Ran holder dinners in May 2025, April 2026 and November 2026. Subject of an April 2026 letter from Sens. Warren, Schiff and Blumenthal and a Senate PSI records request (November 2026).",
     "role": "$TRUMP Memecoin Operator",
     "one_liner": "$TRUMP operator; $635M in royalties to Trump's CIC Digital in 2025"
   },
@@ -315,9 +315,9 @@
     "slug": "donald-trump-jr",
     "name": "Donald Trump Jr.",
     "type": "person",
-    "bio": "Eldest son of Donald Trump. Designated 'Web3 Ambassador' alongside his brother Eric for World Liberty Financial. His 1789 Capital invested in Polymarket in August 2025 (stake later reported at about $300M) and he joined its advisory board; he was also a paid Kalshi adviser from January 2025 until Kalshi ended the role on November 12, 2026.",
+    "bio": "Eldest son of Donald Trump. Designated 'Web3 Ambassador' alongside his brother Eric for World Liberty Financial. 1789 Capital, the venture firm where he is a partner, invested in Polymarket in August 2025 and later put about $300M into a $1B round it led; he joined Polymarket's advisory board; he was also a paid Kalshi adviser from January 2025 until Kalshi ended the role on November 12, 2026.",
     "role": "Web3 Ambassador, WLF — Trump Organization exec",
-    "one_liner": "WLF promoter; Polymarket stake, former Kalshi adviser",
+    "one_liner": "WLF promoter; Polymarket adviser, former Kalshi adviser",
     "photo_url": "/photos/donald-trump-jr.jpg"
   },
   {
@@ -325,7 +325,7 @@
     "slug": "melania-trump",
     "name": "Melania Trump",
     "type": "person",
-    "bio": "First Lady of the United States. Launched the $MELANIA memecoin on January 19, 2025 through MKT World LLC, which withdrew about $65M while the token fell more than 99% from its peak. Trump's 2025 financial disclosure shows MKT World earned $6.0M from an NFT/collectibles license. The same deployer (Hayden Davis / Kelsier Ventures) later ran the Argentine $LIBRA token; a federal judge dismissed the $LIBRA class action in September 2026, blocking a bid to add $MELANIA claims.",
+    "bio": "First Lady of the United States. Launched the $MELANIA memecoin on January 19, 2025 through MKT World LLC, which withdrew about $65M while the token fell more than 99% from its peak (about $13 to about $0.04). Trump's 2025 financial disclosure shows MKT World earned $6.0M from an NFT/collectibles license. The same deployer (Hayden Davis / Kelsier Ventures) later ran the Argentine $LIBRA token; a federal judge dismissed the $LIBRA class action in September 2026, blocking a bid to add $MELANIA claims.",
     "role": "First Lady — $MELANIA Token Beneficiary",
     "one_liner": "$65M extracted from memecoin launched night before inauguration",
     "photo_url": "/photos/melania-trump.jpg"
@@ -493,7 +493,7 @@
     "type": "company",
     "bio": "Crypto-based prediction market. Donald Trump Jr.'s 1789 Capital invested in August 2025 and he joined its advisory board; 1789 later led a $1B round, giving it a stake reported at about $300M.",
     "role": "Crypto prediction market",
-    "one_liner": "Don Jr.'s 1789 Capital holds a ~$300M stake",
+    "one_liner": "Don Jr. is an adviser; his firm 1789 Capital invested ~$300M",
     "photo_url": null
   },
   {
@@ -511,9 +511,9 @@
     "slug": "sec",
     "name": "US Securities and Exchange Commission",
     "type": "organization",
-    "bio": "Federal securities regulator. Paused its 2023 fraud case against Justin Sun in February 2025, a month after Trump took office, and dismissed it on March 5, 2026 with a $10M penalty paid by Rainberry (formerly BitTorrent Inc.). Also dropped or ended cases against Coinbase, Kraken and Binance in 2025.",
+    "bio": "Federal securities regulator. Paused its 2023 fraud case against Justin Sun in February 2025, a month after Trump took office, and on March 5, 2026 announced a proposed final judgment, subject to court approval, dismissing all claims against Sun with prejudice while Rainberry (formerly BitTorrent Inc.) agreed to a $10M penalty. Also dropped or ended cases against Coinbase, Kraken and Binance in 2025.",
     "role": "US Government Agency",
-    "one_liner": "Paused, then dropped, its fraud case against Justin Sun",
+    "one_liner": "Paused, then moved to drop, its fraud case against Justin Sun",
     "photo_url": null
   },
   {

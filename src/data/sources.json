@@ -106,7 +106,7 @@
     "id": "src-senate-letter",
     "url": "https://www.banking.senate.gov/imo/media/doc/20260408_warren_schiff_blumenthal_letter_to_fff_llc_re_trump_memecoin_conferencepdf.pdf",
     "title": "Senate Letter to Fight Fight Fight LLC re: Trump Memecoin",
-    "publisher": "US Senate Banking Committee",
+    "publisher": "Sens. Warren, Schiff & Blumenthal (Senate Banking minority)",
     "date": "2026-04-08",
     "tier": "official"
   },
@@ -546,5 +546,57 @@
     "publisher": "OPB / NPR",
     "date": "2026-11-04",
     "tier": "major_publication"
+  },
+  {
+    "id": "src-wh-witkoff-278e",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2026/09/Witkoff-Steven-2026-Annual.pdf",
+    "title": "Steven Witkoff, OGE Form 278e Annual Report (2026)",
+    "publisher": "White House / Office of Government Ethics",
+    "date": "2026-09",
+    "tier": "official",
+    "excerpt": "Witkoff Holdings LLC distributions $106,938,819 ($68,875,000 cash + $38,063,819 cryptocurrency); holdings list WC Digital Fi LLC (World Liberty Financial) and WC Digital SC LLC (SC Financial Technologies)"
+  },
+  {
+    "id": "src-cnbc-emoluments",
+    "url": "https://www.cnbc.com/2026/10/22/trump-world-liberty-crypto-lawsuit-uae.html",
+    "title": "Lawsuit accuses Trump, World Liberty of 'corruptly profiting' from foreign emoluments",
+    "publisher": "CNBC",
+    "date": "2026-10-22",
+    "tier": "major_publication",
+    "excerpt": "Circle: 'did not initiate, direct, authorize, or participate in the filing'"
+  },
+  {
+    "id": "src-senate-rollcall-clarity",
+    "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00234.htm",
+    "title": "Roll Call Vote 119th Congress, 2nd Session, Vote 234 (cloture on motion to proceed to H.R. 3633)",
+    "publisher": "US Senate",
+    "date": "2026-09-15",
+    "tier": "official"
+  },
+  {
+    "id": "src-coingecko-wlfi",
+    "url": "https://www.coingecko.com/en/coins/world-liberty-financial",
+    "title": "World Liberty Financial (WLFI) price data",
+    "publisher": "CoinGecko",
+    "date": "2026-11-28",
+    "tier": "specialist",
+    "excerpt": "ATH $0.3313 (Sep 1 2025); ATL $0.01519 (Nov 28 2026, 4:44 PM PT)"
+  },
+  {
+    "id": "src-coingecko-trump",
+    "url": "https://www.coingecko.com/en/coins/official-trump",
+    "title": "Official Trump (TRUMP) price data",
+    "publisher": "CoinGecko",
+    "date": "2026-11-28",
+    "tier": "specialist",
+    "excerpt": "ATH $73.43 (Jan 19 2025); ATL $0.729 (Nov 28 2026)"
+  },
+  {
+    "id": "src-gizmodo-reuters-23b",
+    "url": "https://gizmodo.com/trump-family-reportedly-made-about-2-3-billion-on-crypto-while-investors-lost-about-2-3-billion-on-trump-related-crypto-2000769825",
+    "title": "Trump family reportedly made about $2.3 billion on crypto while investors lost about $2.3 billion",
+    "publisher": "Gizmodo (citing Reuters)",
+    "date": "2026-06-09",
+    "tier": "specialist"
   }
 ]

@@ -119,7 +119,8 @@
     "source_ids": [
       "src-wikipedia-witkoff",
       "src-forbes-witkoff-enriched",
-      "src-gma-witkoff"
+      "src-gma-witkoff",
+      "src-wh-witkoff-278e"
     ]
   },
   {
@@ -991,7 +992,7 @@
     "target_id": "e-sun",
     "type": "political",
     "claim_type": "documented",
-    "description": "Paused fraud case (Feb 2025), then dismissed it (Mar 5 2026); Rainberry paid $10M",
+    "description": "Paused fraud case (Feb 2025); Mar 5 2026 proposed judgment dismisses claims against Sun with prejudice, Rainberry agrees to $10M penalty (subject to court approval)",
     "date_precision": "day",
     "source_ids": [
       "src-sec-sun",
@@ -1005,7 +1006,7 @@
     "target_id": "o-wlf",
     "type": "financial",
     "claim_type": "alleged",
-    "description": "Sued WLF alleging a hidden token freeze and extortion; WLF countersued for defamation",
+    "description": "Sued WLF alleging a hidden token freeze and extortion; WLF filed a separate defamation suit in Florida",
     "date_precision": "day",
     "source_ids": [
       "src-sun-complaint",
@@ -1088,9 +1089,9 @@
     "id": "r-82",
     "source_id": "e-don-jr",
     "target_id": "o-polymarket",
-    "type": "financial",
+    "type": "advisory",
     "claim_type": "reported",
-    "description": "1789 Capital invested; he joined advisory board (stake later ~$300M)",
+    "description": "Advisory board member since Aug 2025; 1789 Capital, where he is a partner, invested ~$300M",
     "date_precision": "day",
     "source_ids": [
       "src-theblock-donjr-polymarket",
@@ -1157,12 +1158,13 @@
     "target_id": "o-wlf",
     "type": "financial",
     "claim_type": "documented",
-    "description": "Disclosed ~$107M in 2025 income from the entity that held his WLF stake",
+    "description": "$106.9M in 2025 distributions from Witkoff Holdings, the holding company that owns his WLF stake (WLF share not broken out)",
     "date_precision": "year",
     "source_ids": [
+      "src-wh-witkoff-278e",
       "src-gma-witkoff"
     ],
-    "amount_cents": 10700000000,
+    "amount_cents": 10693881900,
     "currency": "USD",
     "date_start": "2025"
   },

@@ -6,7 +6,7 @@ const STORY_CARDS: Array<{ title: string; description: string; focus: string; hr
   {
     title: "The WLFI Crash",
     description:
-      "On Nov 27\u201328, 2026 WLFI fell more than 50% to a record $0.0158 \u2014 down ~95% from its peak \u2014 after WLF sold ~$20M of ETH to prop up a loan on its CTO\u2019s own protocol. USD1 briefly broke its peg.",
+      "On Nov 27\u201328, 2026 WLFI fell more than 50% to a record low near $0.015 \u2014 down ~95% from its peak \u2014 after WLF sold ~$20M of ETH to prop up a loan on its CTO\u2019s own protocol. USD1 briefly broke its peg.",
     focus: "world-liberty-financial",
     href: "/org/world-liberty-financial",
     wide: true,

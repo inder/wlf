@@ -40,7 +40,7 @@ const KEY_FINDINGS = [
   },
   {
     title: 'The Billion-Dollar Family',
-    description: 'Trump\'s own 2025 financial disclosure: $635M in $TRUMP royalties (CIC Digital) + $500M+ from WLF token sales + $6M to Melania\'s MKT World = at least $1.2 billion in one year (AP, Bloomberg). The Center for American Progress puts the 2025 total at $2.4 billion.',
+    description: 'Trump\'s own 2025 financial disclosure: $635M in $TRUMP royalties (CIC Digital) + $500M+ from WLF token sales + $6M to Melania\'s MKT World = $1.2–1.4 billion in one year (AP, Bloomberg). The Center for American Progress puts the 2025 total at $2.4 billion.',
     color: 'from-amber-900/40 to-amber-950/40',
     border: 'border-amber-800/30',
   },
@@ -124,10 +124,10 @@ export default function MelaniaPage() {
               <div><span className="text-gray-500">Feb 2025</span> — $LIBRA scandal (same deployer)</div>
               <div><span className="text-gray-500">Oct 2025</span> — Court filing alleges conspiracy</div>
               <div><span className="text-gray-500">Dec 2025</span> — Bloomberg exposes Zanker&apos;s role in both coins</div>
-              <div><span className="text-gray-500">Apr 2026</span> — Senate Banking Committee letter</div>
+              <div><span className="text-gray-500">Apr 2026</span> — Sens. Warren, Schiff &amp; Blumenthal letter to Fight Fight Fight</div>
               <div><span className="text-gray-500">Jun 2026</span> — Trump&apos;s disclosure: $635M in $TRUMP royalties, $6M to MKT World</div>
               <div><span className="text-gray-500">Sep 2026</span> — Judge dismisses $LIBRA class action, blocks $MELANIA claims</div>
-              <div><span className="text-gray-500">Nov 2026</span> — $TRUMP hits record low near $0.90</div>
+              <div><span className="text-gray-500">Nov 2026</span> — $TRUMP hits record low of $0.73, ~99% below peak</div>
             </div>
           </div>
 
