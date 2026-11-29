@@ -11,7 +11,7 @@ export default function Image() {
     path: '',
     stats: [
       { value: '$0.015', label: 'WLFI record low, Nov 28' },
-      { value: '$500M+', label: 'WLF token sales to Trump family' },
+      { value: '$500M+', label: 'to Trump family from WLF sales' },
       { value: '$187M', label: 'UAE deal money to Trump entities' },
     ],
   });

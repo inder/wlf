@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { entities, getEntity, getCountryConnections, formatAmount } from '@/lib/data';
 import { VISUAL_COLORS, RELATION_TO_VISUAL, CLAIM_TYPE_LABELS } from '@/lib/types';
 import type { Metadata } from 'next';
+import { SHARE_IMAGE } from '@/lib/og-card';
 
 export function generateStaticParams() {
   return entities
@@ -25,13 +26,13 @@ export async function generateMetadata({
     openGraph: {
       title: `${entity.name} — WLF Investigation`,
       description: entity.one_liner,
-      images: ['/opengraph-image'],
+      images: [SHARE_IMAGE],
     },
     twitter: {
       card: 'summary_large_image',
       title: `${entity.name} — WLF Investigation`,
       description: entity.one_liner,
-      images: ['/opengraph-image'],
+      images: [SHARE_IMAGE],
     },
   };
 }

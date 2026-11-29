@@ -10,9 +10,9 @@ export default function Image() {
     headline: 'Foreign money, policy favors, and the crash',
     path: '/timeline',
     stats: [
-      { value: '49%', label: 'of WLF bought by UAE royal' },
+      { value: '49%', label: "of WLF bought by UAE royal's firm" },
       { value: '~95%', label: 'WLFI fall from peak' },
-      { value: '$0.729', label: '$TRUMP record low' },
+      { value: '$0.729', label: '$TRUMP record low, Nov 2026' },
     ],
   });
 }

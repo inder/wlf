@@ -11,7 +11,7 @@ export default function Image() {
     path: '/flows',
     stats: [
       { value: '$635M', label: '$TRUMP royalties to Trump' },
-      { value: '$500M+', label: 'WLF sales to Trump family' },
+      { value: '$500M+', label: 'to Trump family from WLF sales' },
       { value: '$187M', label: 'UAE deal to Trump entities' },
     ],
   });

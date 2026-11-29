@@ -6,6 +6,14 @@ import { ImageResponse } from 'next/og';
 
 export const OG_SIZE = { width: 1200, height: 630 };
 
+// For pages without their own card (entity pages): the home card, with explicit
+// dimensions and alt since a metadata-object image gets neither automatically.
+export const SHARE_IMAGE = {
+  url: '/opengraph-image',
+  ...OG_SIZE,
+  alt: 'The WLFI crash: World Liberty Financial token down about 95% from its peak',
+};
+
 type Stat = { value: string; label: string };
 
 export function renderCard({
