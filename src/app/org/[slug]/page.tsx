@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { entities, getEntity, getEntityConnections, getSourcesByIds, formatAmount } from '@/lib/data';
 import { VISUAL_COLORS, RELATION_TO_VISUAL, CLAIM_TYPE_LABELS, SOURCE_TIER_CONFIG } from '@/lib/types';
 import type { Metadata } from 'next';
+import { SHARE_IMAGE } from '@/lib/og-card';
 
 const ORG_COLORS: Record<string, { bg: string; border: string; text: string; accent: string; indicator: string }> = {
   organization: {
@@ -42,6 +43,13 @@ export async function generateMetadata({
     openGraph: {
       title: `${entity.name} — WLF Investigation`,
       description: entity.one_liner,
+      images: [SHARE_IMAGE],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: `${entity.name} — WLF Investigation`,
+      description: entity.one_liner,
+      images: [SHARE_IMAGE],
     },
   };
 }

@@ -42,9 +42,9 @@
     "slug": "melania-token",
     "name": "$MELANIA Token",
     "type": "organization",
-    "bio": "Solana memecoin launched January 19, 2025. 1 billion total supply with ~90% held by insiders. Peaked at $2B+ market cap, then crashed 98%. Top 10 wallets controlled 85%+ of supply. No utility, no roadmap — pure speculation on the Trump brand. Bubblemaps analysis showed Sybil-like wallet distribution to fake decentralization.",
+    "bio": "Solana memecoin launched January 19, 2025. 1 billion total supply with ~90% held by insiders. Peaked at $2B+ market cap, then fell more than 99%. Top 10 wallets controlled 85%+ of supply. No utility, no roadmap — pure speculation on the Trump brand. Bubblemaps analysis showed Sybil-like wallet distribution to fake decentralization.",
     "role": "Memecoin (Solana SPL Token)",
-    "one_liner": "98% crash, 90% insider-held, $2B peak wiped out"
+    "one_liner": "99%+ crash, 90% insider-held, $2B peak wiped out"
   },
   {
     "id": "m-libra-token",

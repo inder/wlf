@@ -7,6 +7,15 @@ export const metadata: Metadata = {
   title: 'Timeline of Events — WLF Investigation',
   description:
     'Chronological timeline revealing the correlation between political appointments, foreign investments, and financial self-dealing in Trump\'s World Liberty Financial.',
+  openGraph: {
+    title: 'Timeline of Events — WLF Investigation',
+    description: 'Foreign money, policy favors, and the Nov 2026 crypto crash, in order. Every event sourced.',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Timeline of Events — WLF Investigation',
+    description: 'Foreign money, policy favors, and the Nov 2026 crypto crash, in order. Every event sourced.',
+  },
 };
 
 export default function TimelinePage() {
