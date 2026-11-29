@@ -274,7 +274,7 @@
     "entity_id": "o-ai-financial",
     "date": "2025-08-11",
     "date_precision": "day",
-    "event": "ALT5 Sigma announces a $1.5B WLFI treasury; Zach Witkoff becomes chairman and Eric Trump joins the board",
+    "event": "ALT5 Sigma announces a $1.5B WLFI treasury; Zach Witkoff becomes chairman and Eric Trump is named an incoming director",
     "source_ids": [
       "src-theblock-alt5"
     ]
@@ -397,7 +397,7 @@
     "entity_id": "e-donald-trump",
     "date": "2026-06-30",
     "date_precision": "day",
-    "event": "Trump's 2025 financial disclosure reports $635M in $TRUMP royalties and $500M+ from WLF token sales — about $1.4B in crypto income (Bloomberg, Al Jazeera; AP put it at ~$1.2B)",
+    "event": "Trump's 2025 financial disclosure reports $635M in $TRUMP royalties and more than $594M from WLF — at least $1.2B in crypto income (Bloomberg Law), about $1.4B by Al Jazeera's count",
     "source_ids": [
       "src-aljazeera-oge",
       "src-bloomberglaw-oge",
@@ -450,7 +450,7 @@
     "entity_id": "e-steve-witkoff",
     "date": "2026-09",
     "date_precision": "month",
-    "event": "Witkoff's disclosure shows $106.9M in 2025 distributions from the holding company that owns his WLF stake; the White House says he fully divested, but the filing still lists the WLF interest",
+    "event": "Witkoff's disclosure shows $106.9M in 2025 distributions from Witkoff Holdings, the holding company that also owns his WLF stake; the White House says he fully divested",
     "source_ids": [
       "src-wh-witkoff-278e",
       "src-gma-witkoff"

@@ -32,7 +32,7 @@ const STORY_CARDS: Array<{ title: string; description: string; focus: string; hr
   {
     title: "Like Father, Like Sons",
     description:
-      "Steve Witkoff negotiates Middle East peace while his sons profit from the same governments. His 2025 disclosure shows ~$107M from the entity that held his WLF stake. He donated $2M+ to Trump PACs.",
+      "Steve Witkoff negotiates Middle East peace while his sons profit from the same governments. His disclosure shows $107M in 2025 distributions from the holding company that also owns his WLF stake. He donated $2M+ to Trump PACs.",
     focus: "steve-witkoff",
     tag: "Conflicts of Interest",
     tagColor: "text-blue-700 bg-blue-50 border-blue-200",

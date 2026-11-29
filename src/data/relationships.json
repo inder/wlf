@@ -247,9 +247,7 @@
     "target_id": "o-wlf",
     "type": "financial",
     "claim_type": "documented",
-    "description": "Settled $2B Binance investment using WLF's USD1 stablecoin",
-    "amount_cents": 200000000000,
-    "currency": "USD",
+    "description": "Settled its $2B Binance investment in WLF's USD1 stablecoin (USD1 minted against reserves — not WLF revenue)",
     "date_precision": "year",
     "date_start": "2025",
     "source_ids": [
@@ -730,9 +728,9 @@
     "target_id": "e-zanker",
     "type": "employment",
     "claim_type": "documented",
-    "description": "Longtime business associate, co-authored book in 2008",
+    "description": "Longtime business associate, co-authored 'Think Big and Kick Ass' (2007)",
     "date_precision": "year",
-    "date_start": "2008",
+    "date_start": "2007",
     "source_ids": [
       "src-wikipedia-trump-coin"
     ]
@@ -984,7 +982,9 @@
     "source_ids": [
       "src-wsj-spy-sheikh"
     ],
-    "date_start": "2025"
+    "date_start": "2025",
+    "amount_cents": 200000000000,
+    "currency": "USD"
   },
   {
     "id": "r-75",
@@ -1021,13 +1021,11 @@
     "target_id": "o-wlf",
     "type": "financial",
     "claim_type": "documented",
-    "description": "$1.5B raise to build a WLFI treasury; WLF contributed $750M in WLFI as lead investor",
+    "description": "$1.5B raise to build a WLFI treasury; WLF, as lead investor, swapped $750M of WLFI for ALT5 shares and warrants",
     "date_precision": "day",
     "source_ids": [
       "src-theblock-alt5"
     ],
-    "amount_cents": 150000000000,
-    "currency": "USD",
     "date_start": "2025-08-11"
   },
   {
@@ -1036,7 +1034,7 @@
     "target_id": "o-ai-financial",
     "type": "employment",
     "claim_type": "reported",
-    "description": "Joined board (Aug 2025); removed from leadership page (Apr 2026)",
+    "description": "Named incoming director (Aug 2025), served as adviser/board observer; removed from leadership page (Apr 2026)",
     "date_precision": "month",
     "source_ids": [
       "src-theblock-alt5",
@@ -1158,14 +1156,12 @@
     "target_id": "o-wlf",
     "type": "financial",
     "claim_type": "documented",
-    "description": "$106.9M in 2025 distributions from Witkoff Holdings, the holding company that owns his WLF stake (WLF share not broken out)",
+    "description": "Owns his WLF stake through Witkoff Holdings, which paid him $106.9M in 2025 distributions (mostly real-estate holding company; WLF share not broken out)",
     "date_precision": "year",
     "source_ids": [
       "src-wh-witkoff-278e",
       "src-gma-witkoff"
     ],
-    "amount_cents": 10693881900,
-    "currency": "USD",
     "date_start": "2025"
   },
   {
@@ -1174,7 +1170,7 @@
     "target_id": "o-wlf",
     "type": "financial",
     "claim_type": "documented",
-    "description": "2025 financial disclosure: more than $500M from WLF token sales",
+    "description": "2025 financial disclosure: more than $500M from WLF token sales, plus ~$65M from WLF equity",
     "date_precision": "year",
     "source_ids": [
       "src-aljazeera-oge",

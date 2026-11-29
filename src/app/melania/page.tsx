@@ -40,7 +40,7 @@ const KEY_FINDINGS = [
   },
   {
     title: 'The Billion-Dollar Family',
-    description: 'Trump\'s own 2025 financial disclosure: $635M in $TRUMP royalties (CIC Digital) + $500M+ from WLF token sales + $6M to Melania\'s MKT World = $1.2–1.4 billion in one year (AP, Bloomberg). The Center for American Progress puts the 2025 total at $2.4 billion.',
+    description: 'Trump\'s own 2025 financial disclosure: $635M in $TRUMP royalties (CIC Digital) + more than $594M from WLF + $6M to Melania\'s MKT World = at least $1.2 billion in one year (Bloomberg Law; Al Jazeera counts ~$1.4 billion). The Center for American Progress puts the 2025 total at $2.4 billion.',
     color: 'from-amber-900/40 to-amber-950/40',
     border: 'border-amber-800/30',
   },
