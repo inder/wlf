@@ -16,7 +16,7 @@ const MelaniaGraph = dynamic(() => import('@/components/MelaniaGraph'), {
 const KEY_FINDINGS = [
   {
     title: 'The $65M Extraction',
-    description: 'MKT World LLC — Melania\'s company since 2021 — withdrew $64.7M in primary sales and fees from the $MELANIA token. The token crashed 98% after insiders sold.',
+    description: 'MKT World LLC — Melania\'s company since 2021 — withdrew $64.7M in primary sales and fees from the $MELANIA token. The token has since fallen more than 99% from its peak.',
     color: 'from-pink-900/40 to-pink-950/40',
     border: 'border-pink-800/30',
   },
@@ -40,7 +40,7 @@ const KEY_FINDINGS = [
   },
   {
     title: 'The Billion-Dollar Family',
-    description: '$362M from $TRUMP + $65M from $MELANIA + $550M from WLF + $42M from USD1 = over $1 billion extracted across the Trump family\'s crypto operations.',
+    description: 'Trump\'s own 2025 financial disclosure: $635M in $TRUMP royalties (CIC Digital) + $500M+ from WLF token sales + $6M to Melania\'s MKT World = $1.2–1.4 billion in one year (AP, Bloomberg). The Center for American Progress puts the 2025 total at $2.4 billion.',
     color: 'from-amber-900/40 to-amber-950/40',
     border: 'border-amber-800/30',
   },
@@ -82,7 +82,7 @@ export default function MelaniaPage() {
           </h1>
           <p className="text-gray-400 text-sm mt-1 max-w-3xl">
             On the night before the inauguration, the First Lady launched a memecoin that briefly
-            hit $2 billion — then crashed 98%. The same deployer later ran the Argentine $LIBRA
+            hit $2 billion — then fell more than 99%. The same deployer later ran the Argentine $LIBRA
             scandal. Bill Zanker connected both Trump memecoins. Dashed-border nodes link to the
             main WLF investigation.
           </p>
@@ -124,7 +124,10 @@ export default function MelaniaPage() {
               <div><span className="text-gray-500">Feb 2025</span> — $LIBRA scandal (same deployer)</div>
               <div><span className="text-gray-500">Oct 2025</span> — Court filing alleges conspiracy</div>
               <div><span className="text-gray-500">Dec 2025</span> — Bloomberg exposes Zanker&apos;s role in both coins</div>
-              <div><span className="text-gray-500">Apr 2026</span> — Senate Banking Committee letter</div>
+              <div><span className="text-gray-500">Apr 2026</span> — Sens. Warren, Schiff &amp; Blumenthal letter to Fight Fight Fight</div>
+              <div><span className="text-gray-500">Jun 2026</span> — Trump&apos;s disclosure: $635M in $TRUMP royalties, $6M to MKT World</div>
+              <div><span className="text-gray-500">Sep 2026</span> — Judge dismisses $LIBRA class action, blocks $MELANIA claims</div>
+              <div><span className="text-gray-500">Nov 2026</span> — $TRUMP hits record low of $0.73, ~99% below peak</div>
             </div>
           </div>
 

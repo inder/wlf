@@ -2,7 +2,17 @@ import Link from "next/link";
 import { getStats, formatAmount } from "@/lib/data";
 import ShareButtons from "@/components/ShareButtons";
 
-const STORY_CARDS = [
+const STORY_CARDS: Array<{ title: string; description: string; focus: string; href?: string; wide?: boolean; tag: string; tagColor: string }> = [
+  {
+    title: "The WLFI Crash",
+    description:
+      "On Nov 27\u201328, 2026 WLFI fell more than 50% to a record low near $0.015 \u2014 down ~95% from its peak \u2014 after WLF sold ~$20M of ETH to prop up a loan on its CTO\u2019s own protocol. USD1 briefly broke its peg.",
+    focus: "world-liberty-financial",
+    href: "/org/world-liberty-financial",
+    wide: true,
+    tag: "Latest \u00b7 Nov 28, 2026",
+    tagColor: "text-red-700 bg-red-50 border-red-200",
+  },
   {
     title: "The $500M Spy Sheikh Deal",
     description:
@@ -22,7 +32,7 @@ const STORY_CARDS = [
   {
     title: "Like Father, Like Sons",
     description:
-      "Steve Witkoff negotiates Middle East peace while his sons profit from the same governments. He hasn't divested from WLF. He donated $2M+ to Trump PACs.",
+      "Steve Witkoff negotiates Middle East peace while his sons profit from the same governments. His 2025 disclosure shows ~$107M from the entity that held his WLF stake. He donated $2M+ to Trump PACs.",
     focus: "steve-witkoff",
     tag: "Conflicts of Interest",
     tagColor: "text-blue-700 bg-blue-50 border-blue-200",
@@ -137,8 +147,8 @@ export default function Home() {
             {STORY_CARDS.map((card) => (
               <Link
                 key={card.focus}
-                href={`/person/${card.focus}`}
-                className="block p-6 bg-white border border-[#e0dcd4] hover:border-gray-400 transition-all group hover:shadow-sm"
+                href={card.href ?? `/person/${card.focus}`}
+                className={`${card.wide ? "md:col-span-2 " : ""}block p-6 bg-white border border-[#e0dcd4] hover:border-gray-400 transition-all group hover:shadow-sm`}
               >
                 <span className={`inline-block text-xs font-medium px-2 py-0.5 border rounded-sm mb-3 ${card.tagColor}`}>
                   {card.tag}

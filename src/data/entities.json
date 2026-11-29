@@ -24,9 +24,9 @@
     "slug": "zach-witkoff",
     "name": "Zach Witkoff",
     "type": "person",
-    "bio": "Son of Steve Witkoff (Trump's Middle East envoy). Married at Mar-a-Lago in 2022 with Trump in attendance. Named his newborn son 'Don James' after Donald Trump in December 2024. Negotiated the Pakistan stablecoin deal. Applied for a U.S. national banking license for World Liberty Trust in January 2026.",
-    "role": "Co-founder, WLF — President of World Liberty Trust",
-    "one_liner": "Envoy's son, named his baby after Trump, negotiated Pakistan deal",
+    "bio": "Son of Steve Witkoff (Trump's special envoy). Married at Mar-a-Lago in 2022 with Trump in attendance; named his newborn son 'Don James' after Donald Trump in December 2024. Signed Pakistan's January 2026 USD1 memorandum for WLF affiliate SC Financial Technologies. Became chairman of ALT5 Sigma, the $1.5B WLFI treasury company, in August 2025. Led World Liberty Trust's bank-charter application (January 2026; conditional OCC approval August 2026) and chairs its holding company. Called Justin Sun's lawsuit 'meritless'.",
+    "role": "Co-founder & CEO, WLF — Chair, WLTC Holdings",
+    "one_liner": "Envoy's son runs WLF, chairs its bank and signed the Pakistan deal",
     "photo_url": null
   },
   {
@@ -44,9 +44,9 @@
     "slug": "steve-witkoff",
     "name": "Steve Witkoff",
     "type": "person",
-    "bio": "New York real estate mogul who founded the Witkoff Group in 1997. Met Trump in 1986; longtime personal friend and business associate. Donated $2+ million to Trump's political action groups. Key Trump campaign fundraiser. Has not fully divested from the Witkoff Group or WLF while serving as US Special Envoy to the Middle East. Forbes reported he 'substantially enriched himself' during his tenure as envoy.",
-    "role": "Co-Founder Emeritus, WLF — US Special Envoy to the Middle East",
-    "one_liner": "US envoy who hasn't divested from WLF, $2M+ to Trump PACs",
+    "bio": "New York real estate mogul who founded the Witkoff Group in 1997. Met Trump in 1986; longtime personal friend and business associate. Donated $2+ million to Trump's political action groups. Served as WLF's Co-Founder Emeritus while US Special Envoy. His 2026 financial disclosure shows $106.9M in 2025 distributions ($68.9M cash, $38.1M crypto) from Witkoff Holdings LLC, the holding company that owns his WLF and SC Financial Technologies interests; it does not say how much came from WLF itself. The White House says he has 'fully divested', but the filing still lists both interests under Witkoff Holdings. At least $31M of the Tahnoun deal's upfront payment went to Witkoff-linked entities. Forbes reported he 'substantially enriched himself' during his tenure.",
+    "role": "Former Co-Founder Emeritus, WLF — US Special Envoy",
+    "one_liner": "Envoy took $107M from the holding company that owns his WLF stake",
     "photo_url": "/photos/steve-witkoff.jpg"
   },
   {
@@ -54,9 +54,9 @@
     "slug": "justin-sun",
     "name": "Justin Sun",
     "type": "person",
-    "bio": "Chinese-born, now citizen of St. Kitts and Nevis. Founder of TRON blockchain. Largest known external WLF investor at $75M+ in WLFI tokens. SEC civil fraud case was quietly dropped in February 2025, shortly after Trump took office and after Sun invested $75M in WLF. Former Ambassador and Permanent Representative of Grenada to the WTO (2021-2023). WLF integrated its USD1 stablecoin into Sun's TRON blockchain.",
-    "role": "WLF Advisor — Largest external investor ($75M+)",
-    "one_liner": "SEC case dropped after $75M WLF investment, TRON founder",
+    "bio": "Chinese-born founder of the TRON blockchain, now a citizen of St. Kitts and Nevis. Bought $75M of WLFI tokens ($30M in November 2024, more in January 2025) and became an adviser. The SEC paused its civil fraud case against him in February 2025, a month after Trump took office, and moved to dismiss it on March 5, 2026 under a proposed final judgment, subject to court approval, in which Rainberry agreed to a $10M penalty. WLF froze his tokens in September 2025; in April 2026 he sued WLF in federal court in San Francisco alleging a hidden blacklist and extortion, and WLF filed a separate defamation suit in Florida. After the November 2026 crash he called on exchanges to delist WLFI and USD1, calling it 'investor fraud' (no evidence given). Former Grenada ambassador to the WTO.",
+    "role": "Early WLF backer and adviser — now suing WLF",
+    "one_liner": "SEC case dropped; $75M WLF backer now alleges 'investor fraud'",
     "photo_url": "/photos/justin-sun.jpg"
   },
   {
@@ -64,8 +64,8 @@
     "slug": "corey-caplan",
     "name": "Corey Caplan",
     "type": "person",
-    "bio": "Early Ethereum builder since 2017. Co-founded Dolomite, a DeFi lending/margin trading platform on Arbitrum. WLF pledged 5 billion WLFI tokens on Dolomite (Caplan's own protocol) to borrow $75 million in stablecoins, draining the USD1 pool and trapping depositors. Over $40 million was sent to Coinbase Prime. Critics compared it to FTX-style self-dealing.",
-    "role": "CTO, WLF — Co-founder of Dolomite",
+    "bio": "Early Ethereum builder. Co-founded Dolomite, a DeFi lending platform that also runs WLF's World Liberty Markets app. In April 2026 WLF pledged about 5 billion WLFI on Dolomite to borrow $75 million in stablecoins, pushing USD1 pool utilization to about 93% and trapping depositors. When WLFI crashed on November 27–28, 2026, WLF sold ~$20M of ETH at a ~$19.3M loss and added collateral to keep the loan from liquidation. The OCC named Caplan CTO of World Liberty Trust in its August 2026 conditional approval.",
+    "role": "CTO, WLF & World Liberty Trust — Co-founder of Dolomite",
     "one_liner": "WLF's CTO borrowed $75M from his own protocol, trapping depositors",
     "photo_url": null
   },
@@ -84,9 +84,9 @@
     "slug": "bill-zanker",
     "name": "Bill Zanker",
     "type": "person",
-    "bio": "Operates Fight Fight Fight LLC, the entity that controls the $TRUMP memecoin. Longtime Trump business associate who co-wrote a book with Trump in 2008. Fight Fight Fight LLC and CIC Digital LLC (a Trump Organization affiliate) hold 80% of all $TRUMP tokens (800 million of 1 billion). The token has generated $350 million in fees. Planning a $200 million fundraise for a 'digital asset treasury company.' Subject of Senate inquiry letters from Warren, Schiff, and Blumenthal.",
+    "bio": "Operates Fight Fight Fight LLC, the entity that controls the $TRUMP memecoin. Longtime Trump business associate who co-wrote a book with Trump in 2008. Fight Fight Fight LLC and CIC Digital LLC (a Trump Organization affiliate) hold 80% of all $TRUMP tokens. Ran holder contests for a May 2025 dinner (top holder: Justin Sun), an April 2026 Mar-a-Lago event and a November 2026 dinner, for which only 130 wallets qualified. $TRUMP hit a record low of $0.729 on November 28, 2026, about 99% below its $73.43 peak. Subject of Senate inquiry letters from Warren, Schiff, Blumenthal.",
     "role": "Operator of $TRUMP coin — Fight Fight Fight LLC",
-    "one_liner": "$350M in memecoin fees, subject of Senate inquiry",
+    "one_liner": "$TRUMP operator; dinners for top holders as token fell ~99%",
     "photo_url": null
   },
   {
@@ -94,9 +94,9 @@
     "slug": "tahnoun-bin-zayed",
     "name": "Sheikh Tahnoun bin Zayed Al Nahyan",
     "type": "person",
-    "bio": "UAE royal family member and National Security Advisor of the UAE, known as 'The Spy Sheikh' for his intelligence role. Purchased 49% of WLF for $500 million via Aryam Investment, signed days before Trump's January 2025 inauguration. $187 million was paid immediately to Trump family entities; at least $31 million went to Witkoff-connected entities. The deal was not disclosed by WLF. Months after this purchase, the Trump administration approved giving the UAE access to 500,000 advanced AI chips per year.",
+    "bio": "UAE royal family member and National Security Advisor, known as 'The Spy Sheikh'. His Aryam Investment 1 bought 49% of WLF for $500 million in a deal signed about January 16, 2025, days before Trump's inauguration; $250M was paid upfront, about $187M of it to Trump family entities and at least $31M to Witkoff-linked entities. The deal was not disclosed until the WSJ reported it in February 2026. A UAE-linked investor also holds 49% of World Liberty Trust's holding company. Chairs G42; in November 2025 Commerce approved up to 35,000 advanced chips for G42, and in July 2026 BIS upgraded the UAE's export-control status.",
     "role": "Secret 49% owner of WLF — UAE National Security Advisor",
-    "one_liner": "Secret $500M stake, UAE spy chief, AI chip deal followed",
+    "one_liner": "Secret $500M stake; UAE chip access followed",
     "photo_url": "/photos/tahnoun-bin-zayed.jpg"
   },
   {
@@ -124,9 +124,9 @@
     "slug": "uae",
     "name": "United Arab Emirates",
     "type": "country",
-    "bio": "The UAE, through entities connected to Sheikh Tahnoun bin Zayed Al Nahyan (National Security Advisor), purchased a secret 49% stake in WLF for $500 million. MGX, an Abu Dhabi state-backed company led by Tahnoun, used $2 billion in WLF's USD1 stablecoin to finance a deal with Binance. The Trump administration subsequently approved giving the UAE access to 500,000 advanced AI chips per year.",
+    "bio": "Entities connected to Sheikh Tahnoun bin Zayed Al Nahyan bought a secret 49% stake in WLF for $500 million. MGX, an Abu Dhabi state-backed company Tahnoun chairs, settled its $2 billion Binance investment in WLF's USD1. In November 2025 the Commerce Department approved up to 35,000 Blackwell-equivalent chips for UAE firm G42, and in July 2026 BIS moved the UAE to a favorable export-control group for approved entities. Senate Democrats called for hearings on the WLF–UAE ties in June 2026.",
     "role": "Foreign Government",
-    "one_liner": "Secret 49% WLF stake via spy chief, $2B USD1 deal, AI chip access"
+    "one_liner": "Secret 49% WLF stake, $2B USD1 deal, AI chip access"
   },
   {
     "id": "c-israel",
@@ -160,9 +160,9 @@
     "slug": "pakistan",
     "name": "Pakistan",
     "type": "country",
-    "bio": "Pakistan's government signed an agreement with SC Financial Technologies (Zach Witkoff's company) to use the USD1 stablecoin for cross-border payments. The deal was negotiated by Zach Witkoff while his father Steve served as US Special Envoy to the Middle East.",
+    "bio": "Pakistan's Crypto Council signed a letter of intent with WLF in April 2025. On January 14, 2026 Pakistan signed a non-binding memorandum with WLF affiliate SC Financial Technologies — signed by Zach Witkoff — to explore USD1 for cross-border payments. In July 2026 Pakistani officials confirmed there had been no pilot, licence or transaction under it.",
     "role": "Foreign Government",
-    "one_liner": "Stablecoin deal with envoy's son's company"
+    "one_liner": "Two crypto deals with WLF; no USD1 pilot yet"
   },
   {
     "id": "c-china",
@@ -187,9 +187,9 @@
     "slug": "world-liberty-financial",
     "name": "World Liberty Financial",
     "type": "organization",
-    "bio": "Trump family crypto venture launched in 2024. Sells WLFI governance tokens. Issues USD1 stablecoin. 49% secretly owned by UAE's Sheikh Tahnoun. CTO borrowed $75M from his own protocol. Connected to sanctioned Cambodian network.",
+    "bio": "Trump family crypto venture launched in September 2024. Sells WLFI governance tokens and issues the USD1 stablecoin (about $4.5B in circulation in October 2026). A UAE vehicle linked to Sheikh Tahnoun bought 49% for $500M days before the 2025 inauguration. WLFI began trading September 1, 2025 at an all-time high near $0.33; on November 27–28, 2026 it crashed more than 50%, hitting a record low near $0.015 after WLF sold ~$20M of ETH to prop up a $75M loan on Dolomite, a protocol co-founded by its CTO. USD1 briefly fell to $0.94. Being sued by early backer Justin Sun; under Senate inquiry over the UAE stake, the sanctioned-network partnership and a $100M buyer tied to a money-laundering probe. Its trust bank received conditional OCC approval in August 2026.",
     "role": "Trump Family Crypto Venture",
-    "one_liner": "Trump crypto empire, $500M secret UAE stake"
+    "one_liner": "Trump crypto venture — WLFI down ~95% from peak after Nov 2026 crash"
   },
   {
     "id": "o-dough",
@@ -205,7 +205,7 @@
     "slug": "dolomite",
     "name": "Dolomite",
     "type": "company",
-    "bio": "DeFi lending/margin trading platform on Arbitrum co-founded by Corey Caplan (WLF's CTO). WLF pledged 5 billion WLFI tokens on Dolomite to borrow $75 million, draining the USD1 pool and trapping depositors.",
+    "bio": "DeFi lending platform co-founded by Corey Caplan (WLF's CTO); also runs WLF's World Liberty Markets app. In April 2026 WLF pledged ~5 billion WLFI to borrow $75 million, draining the USD1 pool. During the November 2026 crash the loan's liquidation price neared $0.021; WLF sold ~$20M of ETH, repaid debt and added ~2B WLFI collateral, leaving 4.99B WLFI backing $21.5M of debt (liquidation ~$0.0063 per WLF).",
     "role": "DeFi Platform (CTO conflict of interest)",
     "one_liner": "WLF CTO's own protocol, $75M self-dealing"
   },
@@ -214,9 +214,9 @@
     "slug": "fight-fight-fight-llc",
     "name": "Fight Fight Fight LLC",
     "type": "company",
-    "bio": "Entity that controls the $TRUMP memecoin, operated by Bill Zanker. Along with CIC Digital LLC (Trump Organization affiliate), holds 80% of all $TRUMP tokens. Generated $350 million in fees. Subject of Senate Banking Committee inquiry.",
+    "bio": "Entity that controls the $TRUMP memecoin, operated by Bill Zanker. Along with CIC Digital LLC (Trump Organization affiliate), holds 80% of all $TRUMP tokens. Trump's 2025 financial disclosure shows CIC Digital received about $635M, almost all royalties from a license with 'Celebration Coins'. Ran holder dinners in May 2025, April 2026 and November 2026. Subject of an April 2026 letter from Sens. Warren, Schiff and Blumenthal and a Senate PSI records request (November 2026).",
     "role": "$TRUMP Memecoin Operator",
-    "one_liner": "$350M in fees, 80% token control, Senate inquiry"
+    "one_liner": "$TRUMP operator; $635M in royalties to Trump's CIC Digital in 2025"
   },
   {
     "id": "o-emerdata",
@@ -259,7 +259,7 @@
     "slug": "mgx",
     "name": "MGX",
     "type": "company",
-    "bio": "Abu Dhabi state-backed investment company led by Sheikh Tahnoun. Used $2 billion in WLF's USD1 stablecoin to finance a deal with Binance.",
+    "bio": "Abu Dhabi state-backed investment company chaired by Sheikh Tahnoun. Settled its $2 billion investment in Binance using WLF's USD1 stablecoin in 2025.",
     "role": "Abu Dhabi State Investment Vehicle",
     "one_liner": "$2B USD1 stablecoin deal with Binance"
   },
@@ -268,7 +268,7 @@
     "slug": "ab-dao",
     "name": "AB DAO",
     "type": "organization",
-    "bio": "WLF partner whose flagship project involved individuals later sanctioned by the US and UK. Part of Cambodia's Prince Group network, described by US authorities as a 'major transnational criminal network' linked to human trafficking.",
+    "bio": "WLF's November 2025 USD1 partner. The controlling shareholder and general manager of its affiliated resort were sanctioned by the US on October 14, 2025 as affiliates of Cambodia's Prince Group, described by US authorities as a 'major transnational criminal network' linked to forced-labor scam compounds. Senators Warren and Reed asked Treasury and DOJ to investigate the partnership in May 2026.",
     "role": "WLF Partner — Sanctioned Network",
     "one_liner": "Linked to sanctioned human trafficking network"
   },
@@ -295,9 +295,9 @@
     "slug": "donald-trump",
     "name": "Donald Trump",
     "type": "person",
-    "bio": "45th and 47th President of the United States. Named 'Chief Crypto Advocate' of World Liberty Financial. The Trump Organization affiliate CIC Digital LLC and Fight Fight Fight LLC hold 80% of $TRUMP memecoin tokens. His family collectively controls WLF through DT Marks DEFI LLC, which received 22.5 billion WLFI governance tokens (75% of total supply). $187 million from Sheikh Tahnoun's secret $500M WLF stake went directly to Trump family entities.",
+    "bio": "45th and 47th President of the United States. Named 'Chief Crypto Advocate' of World Liberty Financial. His family's DT Marks DEFI LLC received 22.5 billion WLFI tokens and is entitled to 75% of WLF's token-sale revenue; the family's equity stake in WLF was reported at about 38% in August 2026. $187 million from Sheikh Tahnoun's secret $500M WLF stake went to Trump family entities. His 2025 financial disclosure (June 2026) reported about $635M in $TRUMP license royalties via CIC Digital and more than $500M from WLF token sales — at least $1.2–1.4 billion in crypto income (AP, Bloomberg). Pardoned Binance founder CZ in October 2025.",
     "role": "Chief Crypto Advocate, WLF — 47th President of the United States",
-    "one_liner": "$187M from secret UAE deal, 75% governance token control, $350M memecoin",
+    "one_liner": "Reported $1.2B+ in 2025 crypto income; $187M from secret UAE deal",
     "photo_url": "/photos/donald-trump.jpg"
   },
   {
@@ -305,9 +305,9 @@
     "slug": "eric-trump",
     "name": "Eric Trump",
     "type": "person",
-    "bio": "Son of Donald Trump and Executive Vice President of the Trump Organization. Designated 'Web3 Ambassador' for World Liberty Financial. Actively promotes WLF on social media and at crypto conferences. Part of the Trump family structure that controls WLF through DT Marks DEFI LLC.",
+    "bio": "Son of Donald Trump and Executive Vice President of the Trump Organization. Designated 'Web3 Ambassador' for World Liberty Financial and reportedly signed the $500M Aryam (Tahnoun) deal days before the 2025 inauguration. Joined the board of ALT5 Sigma, the $1.5B WLFI treasury company, in August 2025; his name disappeared from its leadership page in April 2026 as the company's stock fell about 90%. Co-founded bitcoin miner American Bitcoin, where he holds 7.4%. Signed a passivity commitment as an indirect investor in World Liberty Trust's holding company.",
     "role": "Web3 Ambassador, WLF — EVP Trump Organization",
-    "one_liner": "WLF's public face in crypto, Trump Organization exec",
+    "one_liner": "Signed the UAE deal; ALT5 director; American Bitcoin co-founder",
     "photo_url": "/photos/eric-trump.jpg"
   },
   {
@@ -315,9 +315,9 @@
     "slug": "donald-trump-jr",
     "name": "Donald Trump Jr.",
     "type": "person",
-    "bio": "Eldest son of Donald Trump. Designated 'Web3 Ambassador' alongside his brother Eric for World Liberty Financial. Part of the Trump family structure that controls WLF through DT Marks DEFI LLC. Actively promotes WLF and Trump-branded crypto ventures.",
+    "bio": "Eldest son of Donald Trump. Designated 'Web3 Ambassador' alongside his brother Eric for World Liberty Financial. 1789 Capital, the venture firm where he is a partner, invested in Polymarket in August 2025 and later put about $300M into a $1B round it led; he joined Polymarket's advisory board; he was also a paid Kalshi adviser from January 2025 until Kalshi ended the role on November 12, 2026.",
     "role": "Web3 Ambassador, WLF — Trump Organization exec",
-    "one_liner": "WLF promoter, part of family's 75% governance token control",
+    "one_liner": "WLF promoter; Polymarket adviser, former Kalshi adviser",
     "photo_url": "/photos/donald-trump-jr.jpg"
   },
   {
@@ -325,7 +325,7 @@
     "slug": "melania-trump",
     "name": "Melania Trump",
     "type": "person",
-    "bio": "First Lady of the United States. Launched the $MELANIA memecoin on January 19, 2025 through MKT World LLC, extracting $65M+ while the token crashed 98%. The same deployer (Hayden Davis / Kelsier Ventures) later ran the Argentine $LIBRA scandal.",
+    "bio": "First Lady of the United States. Launched the $MELANIA memecoin on January 19, 2025 through MKT World LLC, which withdrew about $65M while the token fell more than 99% from its peak (about $13 to about $0.04). Trump's 2025 financial disclosure shows MKT World earned $6.0M from an NFT/collectibles license. The same deployer (Hayden Davis / Kelsier Ventures) later ran the Argentine $LIBRA token; a federal judge dismissed the $LIBRA class action in September 2026, blocking a bid to add $MELANIA claims.",
     "role": "First Lady — $MELANIA Token Beneficiary",
     "one_liner": "$65M extracted from memecoin launched night before inauguration",
     "photo_url": "/photos/melania-trump.jpg"
@@ -335,7 +335,7 @@
     "slug": "barron-trump",
     "name": "Barron Trump",
     "type": "person",
-    "bio": "Youngest son of Donald Trump. Credited as a 'DeFi visionary' by the family and reportedly the driving force behind the Trump family's entry into crypto. Named as a beneficiary of DT Marks DEFI LLC, the entity that controls 75% of WLF governance tokens.",
+    "bio": "Youngest son of Donald Trump. Credited as a 'DeFi visionary' by the family and reportedly the driving force behind the Trump family's entry into crypto. Named as a beneficiary of DT Marks DEFI LLC, the Trump entity that holds 22.5 billion WLFI tokens.",
     "role": "DeFi Visionary, WLF — Beneficiary of DT Marks DEFI LLC",
     "one_liner": "Reportedly drove Trump family into crypto, DT Marks beneficiary",
     "photo_url": "/photos/barron-trump.jpg"
@@ -415,5 +415,125 @@
     "bio": "Digital media and Web3 entertainment company led by CEO Matt L Morgan, a WLF advisor.",
     "role": "Web3 Entertainment Company",
     "one_liner": "WLF advisor Morgan's entertainment studio"
+  },
+  {
+    "id": "o-world-liberty-trust",
+    "slug": "world-liberty-trust",
+    "name": "World Liberty Trust Co.",
+    "type": "company",
+    "bio": "WLF's proposed national trust bank. Applied to the OCC for a national trust charter in January 2026 and received preliminary conditional approval on August 14, 2026 to issue, redeem and safeguard USD1 reserves (taking over custody from BitGo). Uninsured; no deposits; $20M minimum tier 1 capital; 18 months to open. Its holding company, WLTC Holdings, is reported to be 49% owned by a UAE-linked investor and about 38% by a Trump-affiliated entity, with Zach Witkoff as board chair. The OCC named Corey Caplan as CTO. Senate Democrats introduced a bill to cancel the charter.",
+    "role": "Proposed national trust bank — USD1 issuer",
+    "one_liner": "OCC conditionally approved a Trump-linked crypto bank",
+    "photo_url": null
+  },
+  {
+    "id": "o-aqua1",
+    "slug": "aqua-1",
+    "name": "Aqua 1",
+    "type": "company",
+    "bio": "Entity that bought about $100M of WLFI tokens in June 2025. The New York Times reported (August 2026) that it is backed by Guren 'Bobby' Zhou, who was arrested in the UK in 2021 on suspicion of money laundering and never charged, and that as much as $75M of the $100M went to a Trump-controlled company. Senator Warren asked Treasury and DOJ to investigate in September 2026.",
+    "role": "WLFI buyer — $100M (June 2025)",
+    "one_liner": "$100M WLFI buyer tied to a money-laundering probe",
+    "photo_url": null
+  },
+  {
+    "id": "o-binance",
+    "slug": "binance",
+    "name": "Binance",
+    "type": "company",
+    "bio": "Crypto exchange founded by Changpeng Zhao. Accepted WLF's USD1 stablecoin to settle MGX's $2 billion investment in 2025. Its founder CZ was pardoned by Trump in October 2025. During the November 27–28, 2026 WLFI crash, Binance's perpetual-futures auto-deleveraging closed traders' positions; WLF said it had no involvement and Binance said it was reviewing the activity. Received records requests from Senator Blumenthal in November 2026.",
+    "role": "World's largest crypto exchange",
+    "one_liner": "Took MGX's $2B in USD1; founder pardoned",
+    "photo_url": null
+  },
+  {
+    "id": "e-cz",
+    "slug": "changpeng-zhao",
+    "name": "Changpeng Zhao (CZ)",
+    "type": "person",
+    "bio": "Founder of Binance. Pleaded guilty in 2023 to anti-money-laundering violations and served four months in prison. Trump pardoned him on October 23, 2025 — months after Binance accepted WLF's USD1 stablecoin for MGX's $2 billion investment.",
+    "role": "Founder, Binance — pardoned October 2025",
+    "one_liner": "Binance founder pardoned after exchange boosted USD1",
+    "photo_url": null
+  },
+  {
+    "id": "o-ai-financial",
+    "slug": "ai-financial",
+    "name": "ALT5 Sigma / AI Financial Corp",
+    "type": "company",
+    "bio": "Nasdaq-listed fintech (formerly ALT5 Sigma, rebranding as AI Financial Corp). Announced a $1.5 billion raise in August 2025 to build a WLFI treasury; WLF was lead investor and contributed $750M in WLFI tokens. Zach Witkoff became board chairman and Eric Trump a director. Its stock fell about 90% from August 2025, it reported a fiscal-year loss of $341M or more, and Eric Trump's name was removed from its leadership page in April 2026.",
+    "role": "Nasdaq-listed WLFI treasury company",
+    "one_liner": "$1.5B WLFI treasury; Eric Trump left its leadership page",
+    "photo_url": null
+  },
+  {
+    "id": "o-american-bitcoin",
+    "slug": "american-bitcoin",
+    "name": "American Bitcoin",
+    "type": "company",
+    "bio": "Bitcoin miner majority-owned by Hut 8, co-founded by Eric Trump, listed on Nasdaq in September 2025. Eric Trump holds 7.4% (68.43M shares). Fell about 40% at its December 2025 lockup expiry and below $1 in 2026, approving a 1-for-15 reverse split in June 2026. Reported Q3 2026 net income of $126M, driven by a $197.3M non-cash bitcoin gain, with 8,427 BTC held (3,090 pledged to Bitmain).",
+    "role": "Trump-family bitcoin miner (Nasdaq: ABTC)",
+    "one_liner": "Eric Trump's bitcoin miner — 8,427 BTC",
+    "photo_url": null
+  },
+  {
+    "id": "o-trump-media",
+    "slug": "trump-media",
+    "name": "Trump Media & Technology Group",
+    "type": "company",
+    "bio": "Parent of Truth Social; Donald Trump is its largest shareholder. Built a bitcoin treasury (about 15,649 BTC at Q3 2026, ~11,385 pledged to a yield program). Announced a $6.42B CRO treasury deal with Crypto.com in August 2025; the parties ended it in August 2026. Reported a Q1 2026 net loss of $405.9M and Q3 2026 net income of $409.7M, mostly non-cash digital-asset gains.",
+    "role": "Truth Social parent (Nasdaq: DJT)",
+    "one_liner": "Trump's media company turned bitcoin treasury",
+    "photo_url": null
+  },
+  {
+    "id": "o-polymarket",
+    "slug": "polymarket",
+    "name": "Polymarket",
+    "type": "company",
+    "bio": "Crypto-based prediction market. Donald Trump Jr.'s 1789 Capital invested in August 2025 and he joined its advisory board; 1789 later led a $1B round, giving it a stake reported at about $300M.",
+    "role": "Crypto prediction market",
+    "one_liner": "Don Jr. is an adviser; his firm 1789 Capital invested ~$300M",
+    "photo_url": null
+  },
+  {
+    "id": "o-kalshi",
+    "slug": "kalshi",
+    "name": "Kalshi",
+    "type": "company",
+    "bio": "CFTC-regulated prediction market. Donald Trump Jr. was a paid adviser from January 2025 until Kalshi ended the role on November 12, 2026; its CEO called the tie an 'optics issue' after his Polymarket investment.",
+    "role": "CFTC-regulated prediction market",
+    "one_liner": "Paid Don Jr. as adviser until November 2026",
+    "photo_url": null
+  },
+  {
+    "id": "g-sec",
+    "slug": "sec",
+    "name": "US Securities and Exchange Commission",
+    "type": "organization",
+    "bio": "Federal securities regulator. Paused its 2023 fraud case against Justin Sun in February 2025, a month after Trump took office, and on March 5, 2026 announced a proposed final judgment, subject to court approval, dismissing all claims against Sun with prejudice while Rainberry (formerly BitTorrent Inc.) agreed to a $10M penalty. Also dropped or ended cases against Coinbase, Kraken and Binance in 2025.",
+    "role": "US Government Agency",
+    "one_liner": "Paused, then moved to drop, its fraud case against Justin Sun",
+    "photo_url": null
+  },
+  {
+    "id": "g-occ",
+    "slug": "occ",
+    "name": "Office of the Comptroller of the Currency",
+    "type": "organization",
+    "bio": "Federal bank regulator. Granted World Liberty Trust Co. preliminary conditional approval for a national trust charter on August 14, 2026. Issued the first final rule implementing the GENIUS Act stablecoin law on October 21, 2026.",
+    "role": "US Government Agency",
+    "one_liner": "Conditionally chartered the Trump family's crypto bank",
+    "photo_url": null
+  },
+  {
+    "id": "g-senate-psi",
+    "slug": "senate-psi",
+    "name": "Senate Permanent Subcommittee on Investigations",
+    "type": "organization",
+    "bio": "The Senate's main investigative subcommittee. In November 2026 Sen. Richard Blumenthal — in line to chair it after Democrats won the Senate — sent follow-up records requests to World Liberty Financial, Fight Fight Fight LLC, Binance and Tether, with a final voluntary deadline of January 4, 2027 before possible subpoenas.",
+    "role": "US Senate investigative panel",
+    "one_liner": "Set records deadlines for WLF, Binance, FFF and Tether",
+    "photo_url": null
   }
 ]

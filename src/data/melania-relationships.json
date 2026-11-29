@@ -7,7 +7,9 @@
     "claim_type": "documented",
     "description": "Founded MKT World LLC in 2021, used to launch $MELANIA token",
     "date_precision": "year",
-    "source_ids": ["ms-1"]
+    "source_ids": [
+      "ms-1"
+    ]
   },
   {
     "id": "mr-2",
@@ -17,7 +19,9 @@
     "claim_type": "documented",
     "description": "MKT World LLC issued and controls $MELANIA token",
     "date_precision": "day",
-    "source_ids": ["ms-1"]
+    "source_ids": [
+      "ms-1"
+    ]
   },
   {
     "id": "mr-3",
@@ -28,7 +32,9 @@
     "description": "$65M extracted from $MELANIA memecoin to Trump family",
     "amount_cents": 6500000000,
     "date_precision": "month",
-    "source_ids": ["ms-2"]
+    "source_ids": [
+      "ms-2"
+    ]
   },
   {
     "id": "mr-4",
@@ -39,7 +45,9 @@
     "description": "$64.7M withdrawn in primary sales and fees",
     "amount_cents": 6470000000,
     "date_precision": "month",
-    "source_ids": ["ms-3"]
+    "source_ids": [
+      "ms-3"
+    ]
   },
   {
     "id": "mr-5",
@@ -49,7 +57,9 @@
     "claim_type": "documented",
     "description": "CEO of Kelsier Ventures",
     "date_precision": "year",
-    "source_ids": ["ms-4"]
+    "source_ids": [
+      "ms-4"
+    ]
   },
   {
     "id": "mr-6",
@@ -59,7 +69,9 @@
     "claim_type": "documented",
     "description": "Kelsier Ventures deployed $MELANIA token contract on Solana",
     "date_precision": "day",
-    "source_ids": ["ms-4"]
+    "source_ids": [
+      "ms-4"
+    ]
   },
   {
     "id": "mr-7",
@@ -69,7 +81,9 @@
     "claim_type": "documented",
     "description": "Same team deployed $LIBRA token for President Milei",
     "date_precision": "month",
-    "source_ids": ["ms-5"]
+    "source_ids": [
+      "ms-5"
+    ]
   },
   {
     "id": "mr-8",
@@ -79,7 +93,9 @@
     "claim_type": "documented",
     "description": "Argentine President promoted $LIBRA, leading to political scandal",
     "date_precision": "month",
-    "source_ids": ["ms-5"]
+    "source_ids": [
+      "ms-5"
+    ]
   },
   {
     "id": "mr-9",
@@ -89,7 +105,9 @@
     "claim_type": "documented",
     "description": "Admitted to sniping $MELANIA tokens before public announcement",
     "date_precision": "day",
-    "source_ids": ["ms-4"]
+    "source_ids": [
+      "ms-4"
+    ]
   },
   {
     "id": "mr-10",
@@ -99,7 +117,9 @@
     "claim_type": "reported",
     "description": "Helped both Donald and Melania Trump launch their memecoins",
     "date_precision": "month",
-    "source_ids": ["ms-2"]
+    "source_ids": [
+      "ms-2"
+    ]
   },
   {
     "id": "mr-11",
@@ -109,7 +129,9 @@
     "claim_type": "documented",
     "description": "Operates Fight Fight Fight LLC, issuer of $TRUMP token",
     "date_precision": "year",
-    "source_ids": ["ms-6"]
+    "source_ids": [
+      "ms-6"
+    ]
   },
   {
     "id": "mr-12",
@@ -120,7 +142,9 @@
     "description": "$362M in $TRUMP memecoin profits to Trump family",
     "amount_cents": 36200000000,
     "date_precision": "year",
-    "source_ids": ["ms-2"]
+    "source_ids": [
+      "ms-2"
+    ]
   },
   {
     "id": "mr-13",
@@ -130,7 +154,9 @@
     "claim_type": "documented",
     "description": "Married — combined crypto empire exceeds $1 billion",
     "date_precision": "year",
-    "source_ids": ["ms-2"]
+    "source_ids": [
+      "ms-2"
+    ]
   },
   {
     "id": "mr-14",
@@ -141,6 +167,36 @@
     "description": "$550M+ from World Liberty Financial token sales",
     "amount_cents": 55000000000,
     "date_precision": "year",
-    "source_ids": ["ms-7"]
+    "source_ids": [
+      "ms-7"
+    ]
+  },
+  {
+    "id": "mr-15",
+    "source_id": "m-kelsier",
+    "target_id": "m-libra-token",
+    "type": "criminal",
+    "claim_type": "alleged",
+    "description": "$LIBRA class action dismissed with prejudice (Sept 29 2026); bid to add $MELANIA claims denied",
+    "date_start": "2026-09-29",
+    "date_precision": "day",
+    "source_ids": [
+      "ms-8"
+    ]
+  },
+  {
+    "id": "mr-16",
+    "source_id": "o-fff",
+    "target_id": "e-donald-trump",
+    "type": "financial",
+    "claim_type": "documented",
+    "description": "CIC Digital (Trump) reported $635.1M in 2025 $TRUMP license royalties",
+    "amount_cents": 63506883500,
+    "currency": "USD",
+    "date_start": "2025",
+    "date_precision": "year",
+    "source_ids": [
+      "ms-9"
+    ]
   }
 ]

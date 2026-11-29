@@ -46,9 +46,9 @@ const CURATED_FLOWS: Array<{
     amount_cents: 200_000_000_000, description: '$2B in USD1 stablecoin for Binance deal',
   },
   {
-    source: 'fff', sourceName: '$TRUMP Memecoin', sourceType: 'company',
+    source: 'aqua1', sourceName: 'Aqua 1', sourceType: 'company',
     target: 'wlf', targetName: 'World Liberty Financial', targetType: 'organization',
-    amount_cents: 35_000_000_000, description: '$350M in memecoin fees',
+    amount_cents: 10_000_000_000, description: '~$100M WLFI purchase; backer probed for money laundering (NYT)',
   },
   {
     source: 'sun', sourceName: 'Justin Sun', sourceType: 'person',
@@ -56,6 +56,11 @@ const CURATED_FLOWS: Array<{
     amount_cents: 7_500_000_000, description: 'Largest external investor, $75M+ in WLFI tokens',
   },
   // Money OUT of WLF
+  {
+    source: 'wlf', sourceName: 'World Liberty Financial', sourceType: 'organization',
+    target: 'trump-family', targetName: 'Trump Family', targetType: 'person',
+    amount_cents: 50_000_000_000, description: '$500M+ from WLF token sales (Trump 2025 disclosure)',
+  },
   {
     source: 'wlf', sourceName: 'World Liberty Financial', sourceType: 'organization',
     target: 'trump-family', targetName: 'Trump Family', targetType: 'person',
@@ -76,6 +81,12 @@ const CURATED_FLOWS: Array<{
     target: 'witkoff', targetName: 'Witkoff Entities', targetType: 'person',
     amount_cents: 3_100_000_000, description: '$31M+ to Witkoff-connected entities from Tahnoun deal',
   },
+  // $TRUMP memecoin royalties bypass WLF entirely
+  {
+    source: 'fff', sourceName: '$TRUMP Memecoin', sourceType: 'company',
+    target: 'trump-family', targetName: 'Trump Family', targetType: 'person',
+    amount_cents: 63_500_000_000, description: '$635M in $TRUMP license royalties to CIC Digital (Trump 2025 disclosure)',
+  },
   // Witkoff side deal (column 2 → 3)
   {
     source: 'witkoff', sourceName: 'Witkoff Entities', sourceType: 'person',
@@ -89,6 +100,7 @@ const COLUMN_MAP: Record<string, number> = {
   tahnoun: 0,
   mgx: 0,
   fff: 0,
+  aqua1: 0,
   sun: 0,
   wlf: 1,
   'trump-family': 2,

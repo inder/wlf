@@ -98,15 +98,15 @@
     "id": "src-reuters-pakistan",
     "url": "https://www.dawn.com/news/1966922/pakistan-signs-mou-with-donald-trump-linked-world-liberty-finance",
     "title": "Pakistan Signs MoU with Trump-Linked World Liberty Financial",
-    "publisher": "Dawn/Reuters",
-    "date": "2026-03-01",
+    "publisher": "Dawn",
+    "date": "2026-01-14",
     "tier": "major_publication"
   },
   {
     "id": "src-senate-letter",
     "url": "https://www.banking.senate.gov/imo/media/doc/20260408_warren_schiff_blumenthal_letter_to_fff_llc_re_trump_memecoin_conferencepdf.pdf",
     "title": "Senate Letter to Fight Fight Fight LLC re: Trump Memecoin",
-    "publisher": "US Senate Banking Committee",
+    "publisher": "Sens. Warren, Schiff & Blumenthal (Senate Banking minority)",
     "date": "2026-04-08",
     "tier": "official"
   },
@@ -158,5 +158,445 @@
     "publisher": "Fortune",
     "date": "2025-08-21",
     "tier": "major_publication"
+  },
+  {
+    "id": "src-theblock-crash",
+    "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+    "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
+    "publisher": "The Block",
+    "date": "2026-11-28",
+    "tier": "major_publication",
+    "excerpt": "WLFI fell from about $0.0345 to $0.0211 in 15 minutes and hit $0.0158 on Binance; WLF sold ~$20M of ETH to pay down its Dolomite loan"
+  },
+  {
+    "id": "src-coindesk-crash",
+    "url": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
+    "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
+    "publisher": "CoinDesk",
+    "date": "2026-11-28",
+    "tier": "major_publication",
+    "excerpt": "12,121 ETH sold via CoW Swap for ~$20.06M at an estimated $19.26M realized loss (EmberCN/Arkham)"
+  },
+  {
+    "id": "src-247-trump-losses",
+    "url": "https://247wallst.com/investing/cryptocurrency/2026/11/28/how-much-did-trumps-family-lose-as-world-liberty-fell-50-in-a-day/",
+    "title": "How Much Did Trump's Family Lose as World Liberty Fell 50% in a Day?",
+    "publisher": "24/7 Wall St.",
+    "date": "2026-11-28",
+    "tier": "specialist",
+    "excerpt": "Estimated ~$480M paper loss on ~22.5B WLFI held by Trump family entities"
+  },
+  {
+    "id": "src-coindesk-apr-low",
+    "url": "https://www.coindesk.com/markets/2026/04/10/trump-backed-wlfi-token-drops-12-to-record-lows-after-team-defends-multi-million-lending-position",
+    "title": "Trump-backed WLFI token drops 12% to record lows after team defends multi-million lending position",
+    "publisher": "CoinDesk",
+    "date": "2026-04-10",
+    "tier": "major_publication"
+  },
+  {
+    "id": "src-theblock-vesting",
+    "url": "https://www.theblock.co/news/ecosystems/2026-04-15-trump-backed-world-liberty-proposes-vesting-overhaul-for-62-3-billion-tokens-would-burn-up-to-10-of-insider-allocation-397597",
+    "title": "Trump-backed World Liberty proposes vesting overhaul for 62.3 billion tokens",
+    "publisher": "The Block",
+    "date": "2026-04-15",
+    "tier": "major_publication"
+  },
+  {
+    "id": "src-bankless-buyback",
+    "url": "https://www.bankless.com/read/news/world-liberty-launches-wlfi-buybacks-as-democrats-circle.md",
+    "title": "World Liberty launches WLFI buybacks as Democrats circle",
+    "publisher": "Bankless",
+    "date": "2026-11-06",
+    "tier": "specialist"
+  },
+  {
+    "id": "src-sec-sun",
+    "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26496",
+    "title": "Litigation Release: Justin Sun, Tron Foundation, BitTorrent Foundation, Rainberry",
+    "publisher": "US Securities and Exchange Commission",
+    "date": "2026-03-05",
+    "tier": "official"
+  },
+  {
+    "id": "src-bloomberg-sec-sun",
+    "url": "https://www.bloomberg.com/news/articles/2026-03-05/sec-ends-case-against-crypto-billionaire-justin-sun",
+    "title": "SEC Ends Case Against Crypto Billionaire Justin Sun",
+    "publisher": "Bloomberg",
+    "date": "2026-03-05",
+    "tier": "major_publication"
+  },
+  {
+    "id": "src-fortune-sun-freeze",
+    "url": "https://fortune.com/crypto/2025/09/05/justin-sun-donald-trump-world-liberty-financial-blacklisted-crypto-address-wlfi",
+    "title": "World Liberty blacklists Justin Sun's crypto address",
+    "publisher": "Fortune",
+    "date": "2025-09-05",
+    "tier": "major_publication"
+  },
+  {
+    "id": "src-theblock-sun-suit",
+    "url": "https://www.theblock.co/news/markets/2026-04-22-justin-sun-sues-world-liberty-financial-398397",
+    "title": "Justin Sun sues World Liberty Financial",
+    "publisher": "The Block",
+    "date": "2026-04-22",
+    "tier": "major_publication"
+  },
+  {
+    "id": "src-sun-complaint",
+    "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.1.0.pdf",
+    "title": "Complaint, Sun v. World Liberty Financial LLC, No. 26-cv-03360 (N.D. Cal.)",
+    "publisher": "US District Court, N.D. California",
+    "date": "2026-04-21",
+    "tier": "official"
+  },
+  {
+    "id": "src-fortune-countersuit",
+    "url": "https://fortune.com/2026/05/04/trump-world-liberty-financial-countersuit-justin-sun-defamation-allegations-of-fraud/",
+    "title": "World Liberty countersues Justin Sun for defamation",
+    "publisher": "Fortune",
+    "date": "2026-05-04",
+    "tier": "major_publication"
+  },
+  {
+    "id": "src-dawn-pakistan-loi",
+    "url": "https://www.dawn.com/news/1906732",
+    "title": "Pakistan Crypto Council signs letter of intent with World Liberty Financial",
+    "publisher": "Dawn",
+    "date": "2025-04-26",
+    "tier": "major_publication"
+  },
+  {
+    "id": "src-theblock-pakistan-mou",
+    "url": "https://www.theblock.co/news/ecosystems/2026-01-14-pakistan-signs-mou-usd1-stablecoin-385513",
+    "title": "Pakistan signs MoU to explore USD1 stablecoin",
+    "publisher": "The Block",
+    "date": "2026-01-14",
+    "tier": "major_publication"
+  },
+  {
+    "id": "src-aljazeera-pakistan",
+    "url": "https://www.aljazeera.com/news/2026/7/3/500m-for-trump-access-for-pakistan-how-a-crypto-diplomatic-bet-paid-off",
+    "title": "$500m for Trump, access for Pakistan: how a crypto diplomatic bet paid off",
+    "publisher": "Al Jazeera",
+    "date": "2026-07-03",
+    "tier": "major_publication",
+    "excerpt": "Pakistani officials confirmed no pilot, licence or transaction under the USD1 MoU"
+  },
+  {
+    "id": "src-theblock-occ",
+    "url": "https://theblock.co/news/regulation/2026-08-14-occ-grants-conditional-approval-trump-world-liberty-national-trust-bank-411906",
+    "title": "OCC grants conditional approval for Trump-linked World Liberty national trust bank",
+    "publisher": "The Block",
+    "date": "2026-08-14",
+    "tier": "major_publication"
+  },
+  {
+    "id": "src-bankingdive-occ",
+    "url": "https://www.bankingdive.com/news/world-liberty-gets-occ-conditional-charter-approval-trump/828035/",
+    "title": "World Liberty gets OCC conditional charter approval",
+    "publisher": "Banking Dive",
+    "date": "2026-08-17",
+    "tier": "major_publication",
+    "excerpt": "Trump family ~38%; UAE-linked investor 49% of the holding company (per WSJ)"
+  },
+  {
+    "id": "src-senate-epcba",
+    "url": "https://www.banking.senate.gov/newsroom/minority/following-approval-of-trump-crypto-company-bank-application-warren-and-colleagues-to-introduce-the-ending-presidential-corruption-in-banking-act",
+    "title": "Warren and colleagues introduce the Ending Presidential Corruption in Banking Act",
+    "publisher": "US Senate Banking Committee (Minority)",
+    "date": "2026-08-15",
+    "tier": "official"
+  },
+  {
+    "id": "src-senate-ab-letter",
+    "url": "https://www.banking.senate.gov/download/20260513-letter-to-bessent-blanche-on-wlf&download=1",
+    "title": "Warren and Reed letter to Treasury and DOJ on World Liberty Financial",
+    "publisher": "US Senate Banking Committee (Minority)",
+    "date": "2026-05-13",
+    "tier": "official"
+  },
+  {
+    "id": "src-senate-aqua1-letter",
+    "url": "https://www.banking.senate.gov/imo/media/doc/20260915lettertobessentandblancheonaqua1.pdf",
+    "title": "Warren letter to Treasury and DOJ on Aqua 1",
+    "publisher": "US Senate Banking Committee (Minority)",
+    "date": "2026-09-15",
+    "tier": "official"
+  },
+  {
+    "id": "src-senate-hearings-letter",
+    "url": "https://www.banking.senate.gov/newsroom/minority/senate-democratic-leaders-call-for-hearings-into-extent-of-donald-trump-trump-family-and-senior-trump-administration-officials-cashing-in-on-foreign-crypto-deals",
+    "title": "Senate Democratic leaders call for hearings on Trump family foreign crypto deals",
+    "publisher": "US Senate Banking Committee (Minority)",
+    "date": "2026-06-23",
+    "tier": "official"
+  },
+  {
+    "id": "src-theblock-aqua1",
+    "url": "https://theblock.co/news/regulation/2026-08-09-world-liberty-received-100-million-from-businessman-investigated-for-money-laundering-nyt-411221",
+    "title": "World Liberty received $100 million from businessman investigated for money laundering: NYT",
+    "publisher": "The Block",
+    "date": "2026-08-09",
+    "tier": "major_publication"
+  },
+  {
+    "id": "src-cointelegraph-psi",
+    "url": "https://cointelegraph.com/news/binance-tether-wlfi-senate-crypto-investigation-records-deadline",
+    "title": "Senate investigator sets records deadlines for Binance, Tether, WLF",
+    "publisher": "Cointelegraph",
+    "date": "2026-11-09",
+    "tier": "specialist"
+  },
+  {
+    "id": "src-aljazeera-oge",
+    "url": "https://www.aljazeera.com/news/2026/6/30/donald-trump-reports-1-4bn-in-cryptocurrency-income-in-government-filing",
+    "title": "Donald Trump reports $1.4bn in cryptocurrency income in government filing",
+    "publisher": "Al Jazeera",
+    "date": "2026-06-30",
+    "tier": "major_publication"
+  },
+  {
+    "id": "src-bloomberglaw-oge",
+    "url": "https://news.bloomberglaw.com/crypto/trump-reports-at-least-1-2-billion-in-2025-crypto-earnings-1",
+    "title": "Trump Reports at Least $1.2 Billion in 2025 Crypto Earnings",
+    "publisher": "Bloomberg Law",
+    "date": "2026-07-01",
+    "tier": "major_publication",
+    "excerpt": "CIC Digital reported $635,068,835, almost all royalties from a license with Celebration Coins"
+  },
+  {
+    "id": "src-cap-memo",
+    "url": "https://www.americanprogress.org/wp-content/uploads/sites/2/2026/07/2026-07-16-Memo-on-Understanding-Trumps-Crypto-Wealth-Updated-Google-Docs.pdf",
+    "title": "Understanding Trump's Crypto Wealth",
+    "publisher": "Center for American Progress",
+    "date": "2026-07-16",
+    "tier": "specialist",
+    "excerpt": "Conservative 2025 total: $2.41B; MKT World LLC reported $6.0M from an NFT/collectibles license"
+  },
+  {
+    "id": "src-gma-witkoff",
+    "url": "https://www.goodmorningamerica.com/news/story/steve-witkoff-earned-107m-trump-affiliated-crypto-venture-136307300",
+    "title": "Steve Witkoff earned $107M from Trump-affiliated crypto venture",
+    "publisher": "ABC News",
+    "date": "2026-09",
+    "tier": "major_publication",
+    "excerpt": "White House says Witkoff has 'fully divested'"
+  },
+  {
+    "id": "src-commerce-chips",
+    "url": "https://commerce.gov/news/press-releases/2025/11/statement-uae-and-saudi-chip-exports",
+    "title": "Statement on UAE and Saudi chip exports",
+    "publisher": "US Department of Commerce",
+    "date": "2025-11-19",
+    "tier": "official",
+    "excerpt": "Approved exports of up to 35,000 Blackwell-equivalent chips each to G42 (UAE) and Humain (Saudi Arabia)"
+  },
+  {
+    "id": "src-fedreg-uae",
+    "url": "https://www.federalregister.gov/documents/2026/07/14/2026-14132/enhanced-favorable-treatment-for-the-united-arab-emirates-under-the-export-administration",
+    "title": "Enhanced Favorable Treatment for the United Arab Emirates Under the Export Administration Regulations",
+    "publisher": "Federal Register (BIS)",
+    "date": "2026-07-14",
+    "tier": "official"
+  },
+  {
+    "id": "src-oversight-report",
+    "url": "https://oversightdemocrats.house.gov/imo/media/doc/12026cryptoreport.pdf",
+    "title": "Professionalized Corruption (interim staff report)",
+    "publisher": "House Oversight Committee Democrats",
+    "date": "2026-01-20",
+    "tier": "official",
+    "excerpt": "At least ~$2.25B in crypto profits, up to $9.72B including paper wealth; at least $436M from foreign interests"
+  },
+  {
+    "id": "src-theblock-clarity",
+    "url": "https://www.theblock.co/news/regulation/2026-09-15-clarity-act-preliminary-vote-falls-short-in-senate-amid-ethics-fight-over-trumps-crypto-wealth-415010",
+    "title": "CLARITY Act preliminary vote falls short in Senate amid ethics fight over Trump's crypto wealth",
+    "publisher": "The Block",
+    "date": "2026-09-15",
+    "tier": "major_publication"
+  },
+  {
+    "id": "src-cryptobriefing-emoluments",
+    "url": "https://cryptobriefing.com/circle-shareholder-sues-trump-world-liberty-financial/",
+    "title": "Circle shareholder sues Trump, World Liberty Financial under Emoluments Clause",
+    "publisher": "Crypto Briefing",
+    "date": "2026-10-23",
+    "tier": "specialist"
+  },
+  {
+    "id": "src-semafor-cz",
+    "url": "https://www.semafor.com/article/10/23/2025/trump-pardons-billionaire-binance-founder",
+    "title": "Trump pardons billionaire Binance founder",
+    "publisher": "Semafor",
+    "date": "2025-10-23",
+    "tier": "major_publication"
+  },
+  {
+    "id": "src-theblock-alt5",
+    "url": "https://www.theblock.co/news/deals/2025-08-11-alt5-sigma-wlfi-token-treasury-strategy-eric-trump-366348",
+    "title": "ALT5 Sigma to raise $1.5 billion for WLFI token treasury strategy, to add Eric Trump to board",
+    "publisher": "The Block",
+    "date": "2025-08-11",
+    "tier": "major_publication"
+  },
+  {
+    "id": "src-bloomberg-eric-alt5",
+    "url": "https://www.spokesman.com/stories/2026/apr/30/eric-trump-disappears-from-troubled-fintechs-publi/",
+    "title": "Eric Trump disappears from troubled fintech's public leadership page",
+    "publisher": "Bloomberg (via Spokesman-Review)",
+    "date": "2026-04-30",
+    "tier": "major_publication"
+  },
+  {
+    "id": "src-fortune-dinner",
+    "url": "https://fortune.com/crypto/2025/05/20/trump-memecoin-dinner-us-senator-justin-sun-billionaire/",
+    "title": "Who's going to Trump's memecoin dinner",
+    "publisher": "Fortune",
+    "date": "2025-05-20",
+    "tier": "major_publication"
+  },
+  {
+    "id": "src-reuters-gala",
+    "url": "https://www.businessday.co.za/world/europe/2026-11-16-trumps-crypto-gala-loses-lustre-as-token-crashes/",
+    "title": "Trump's crypto gala loses lustre as token crashes",
+    "publisher": "Reuters (via BusinessDay)",
+    "date": "2026-11-16",
+    "tier": "major_publication",
+    "excerpt": "Only 130 wallets made the final leaderboard, holding a combined $8.6M; TRUMP about $0.92"
+  },
+  {
+    "id": "src-decrypt-trump-low",
+    "url": "https://decrypt.co/383524/doomed-from-the-start-president-trumps-meme-coin-hits-new-lows-after-midterms",
+    "title": "President Trump's meme coin hits new lows after midterms",
+    "publisher": "Decrypt",
+    "date": "2026-11-18",
+    "tier": "specialist"
+  },
+  {
+    "id": "src-cryptoslate-libra-dismissal",
+    "url": "https://cryptoslate.com/us-judge-kills-mileis-libra-memecoin-lawsuit/",
+    "title": "US judge kills Milei's LIBRA memecoin lawsuit",
+    "publisher": "CryptoSlate",
+    "date": "2026-10-03",
+    "tier": "specialist",
+    "excerpt": "SDNY dismissed the amended complaint with prejudice, blocking the bid to add MELANIA claims"
+  },
+  {
+    "id": "src-fortune-abtc",
+    "url": "https://fortune.com/crypto/2025/09/03/american-bitcoin-nasdaq-trading-eric-donald-trump-jr-hut-8/",
+    "title": "American Bitcoin begins trading on Nasdaq",
+    "publisher": "Fortune",
+    "date": "2025-09-03",
+    "tier": "major_publication"
+  },
+  {
+    "id": "src-abtc-8k",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001755953/000119312526447441/abtc-ex99_1.htm",
+    "title": "American Bitcoin Q3 2026 results (Form 8-K, Ex. 99.1)",
+    "publisher": "US Securities and Exchange Commission (EDGAR)",
+    "date": "2026-11-04",
+    "tier": "official"
+  },
+  {
+    "id": "src-theblock-djt-q3",
+    "url": "https://theblock.co/news/business/2026-11-09-trump-media-q3-profit-436964",
+    "title": "Trump Media posts Q3 profit on digital-asset gains",
+    "publisher": "The Block",
+    "date": "2026-11-09",
+    "tier": "major_publication"
+  },
+  {
+    "id": "src-cryptonews-djt-cro",
+    "url": "https://crypto.news/trump-media-crypto-com-end-6-42b-cro-treasury-deal/",
+    "title": "Trump Media, Crypto.com end $6.42B CRO treasury deal",
+    "publisher": "crypto.news",
+    "date": "2026-08-09",
+    "tier": "specialist"
+  },
+  {
+    "id": "src-theblock-donjr-polymarket",
+    "url": "https://www.theblock.co/news/regulation/2025-08-26-donald-trump-jr-invests-in-polymarket-and-joins-advisory-board-368292",
+    "title": "Donald Trump Jr. invests in Polymarket and joins advisory board",
+    "publisher": "The Block",
+    "date": "2025-08-26",
+    "tier": "major_publication"
+  },
+  {
+    "id": "src-wjla-kalshi",
+    "url": "https://wjla.com/news/nation-world/kalshi-ends-trump-jrs-advisory-role-after-polymarket-investment",
+    "title": "Kalshi ends Trump Jr.'s advisory role after Polymarket investment",
+    "publisher": "Sinclair / WJLA",
+    "date": "2026-11-12",
+    "tier": "specialist"
+  },
+  {
+    "id": "src-theblock-dtmarks",
+    "url": "https://www.theblock.co/news/business/2025-06-19-trump-linked-firm-quietly-reduces-20-of-its-equity-interests-in-world-liberty-financial-358892",
+    "title": "Trump-linked firm quietly reduces 20% of its equity interests in World Liberty Financial",
+    "publisher": "The Block",
+    "date": "2025-06-19",
+    "tier": "major_publication"
+  },
+  {
+    "id": "src-opb-midterms",
+    "url": "https://www.opb.org/article/2026/11/04/2026-midterms-democrats-win-the-senate/",
+    "title": "2026 midterms: Democrats win the Senate",
+    "publisher": "OPB / NPR",
+    "date": "2026-11-04",
+    "tier": "major_publication"
+  },
+  {
+    "id": "src-wh-witkoff-278e",
+    "url": "https://www.whitehouse.gov/wp-content/uploads/2026/09/Witkoff-Steven-2026-Annual.pdf",
+    "title": "Steven Witkoff, OGE Form 278e Annual Report (2026)",
+    "publisher": "White House / Office of Government Ethics",
+    "date": "2026-09",
+    "tier": "official",
+    "excerpt": "Witkoff Holdings LLC distributions $106,938,819 ($68,875,000 cash + $38,063,819 cryptocurrency); holdings list WC Digital Fi LLC (World Liberty Financial) and WC Digital SC LLC (SC Financial Technologies)"
+  },
+  {
+    "id": "src-cnbc-emoluments",
+    "url": "https://www.cnbc.com/2026/10/22/trump-world-liberty-crypto-lawsuit-uae.html",
+    "title": "Lawsuit accuses Trump, World Liberty of 'corruptly profiting' from foreign emoluments",
+    "publisher": "CNBC",
+    "date": "2026-10-22",
+    "tier": "major_publication",
+    "excerpt": "Circle: 'did not initiate, direct, authorize, or participate in the filing'"
+  },
+  {
+    "id": "src-senate-rollcall-clarity",
+    "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00234.htm",
+    "title": "Roll Call Vote 119th Congress, 2nd Session, Vote 234 (cloture on motion to proceed to H.R. 3633)",
+    "publisher": "US Senate",
+    "date": "2026-09-15",
+    "tier": "official"
+  },
+  {
+    "id": "src-coingecko-wlfi",
+    "url": "https://www.coingecko.com/en/coins/world-liberty-financial",
+    "title": "World Liberty Financial (WLFI) price data",
+    "publisher": "CoinGecko",
+    "date": "2026-11-28",
+    "tier": "specialist",
+    "excerpt": "ATH $0.3313 (Sep 1 2025); ATL $0.01519 (Nov 28 2026, 4:44 PM PT)"
+  },
+  {
+    "id": "src-coingecko-trump",
+    "url": "https://www.coingecko.com/en/coins/official-trump",
+    "title": "Official Trump (TRUMP) price data",
+    "publisher": "CoinGecko",
+    "date": "2026-11-28",
+    "tier": "specialist",
+    "excerpt": "ATH $73.43 (Jan 19 2025); ATL $0.729 (Nov 28 2026)"
+  },
+  {
+    "id": "src-gizmodo-reuters-23b",
+    "url": "https://gizmodo.com/trump-family-reportedly-made-about-2-3-billion-on-crypto-while-investors-lost-about-2-3-billion-on-trump-related-crypto-2000769825",
+    "title": "Trump family reportedly made about $2.3 billion on crypto while investors lost about $2.3 billion",
+    "publisher": "Gizmodo (citing Reuters)",
+    "date": "2026-06-09",
+    "tier": "specialist"
   }
 ]
