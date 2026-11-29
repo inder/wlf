@@ -36,16 +36,6 @@ const CURATED_FLOWS: Array<{
 }> = [
   // Money IN to WLF
   {
-    source: 'tahnoun', sourceName: 'Sheikh Tahnoun (UAE)', sourceType: 'person',
-    target: 'wlf', targetName: 'World Liberty Financial', targetType: 'organization',
-    amount_cents: 50_000_000_000, description: 'Secret 49% stake via Aryam Investment',
-  },
-  {
-    source: 'mgx', sourceName: 'MGX (Abu Dhabi)', sourceType: 'company',
-    target: 'wlf', targetName: 'World Liberty Financial', targetType: 'organization',
-    amount_cents: 200_000_000_000, description: '$2B in USD1 stablecoin for Binance deal',
-  },
-  {
     source: 'aqua1', sourceName: 'Aqua 1', sourceType: 'company',
     target: 'wlf', targetName: 'World Liberty Financial', targetType: 'organization',
     amount_cents: 10_000_000_000, description: '~$100M WLFI purchase; backer probed for money laundering (NYT)',
@@ -53,7 +43,12 @@ const CURATED_FLOWS: Array<{
   {
     source: 'sun', sourceName: 'Justin Sun', sourceType: 'person',
     target: 'wlf', targetName: 'World Liberty Financial', targetType: 'organization',
-    amount_cents: 7_500_000_000, description: 'Largest external investor, $75M+ in WLFI tokens',
+    amount_cents: 7_500_000_000, description: '$75M in WLFI tokens (Nov 2024 to Jan 2025)',
+  },
+  {
+    source: 'dolomite', sourceName: 'Dolomite (CTO\'s protocol)', sourceType: 'company',
+    target: 'wlf', targetName: 'World Liberty Financial', targetType: 'organization',
+    amount_cents: 7_500_000_000, description: 'WLF borrowed $75M against ~5B WLFI on its CTO\'s protocol (~$21.5M outstanding after Nov 2026)',
   },
   // Money OUT of WLF
   {
@@ -63,23 +58,19 @@ const CURATED_FLOWS: Array<{
   },
   {
     source: 'wlf', sourceName: 'World Liberty Financial', sourceType: 'organization',
-    target: 'trump-family', targetName: 'Trump Family', targetType: 'person',
-    amount_cents: 18_700_000_000, description: '$187M from Tahnoun stake paid to Trump entities',
-  },
-  {
-    source: 'wlf', sourceName: 'World Liberty Financial', sourceType: 'organization',
     target: 'herro-folkman', targetName: 'Herro & Folkman', targetType: 'person',
     amount_cents: 6_500_000_000, description: 'Co-founders collected $65M from WLF',
   },
+  // Paid directly by Tahnoun's Aryam for its secret 49% stake (not via WLF)
   {
-    source: 'wlf', sourceName: 'World Liberty Financial', sourceType: 'organization',
-    target: 'dolomite', targetName: 'Dolomite (CTO)', targetType: 'company',
-    amount_cents: 7_500_000_000, description: 'CTO borrowed $75M from his own protocol',
+    source: 'tahnoun', sourceName: 'Sheikh Tahnoun (UAE)', sourceType: 'person',
+    target: 'trump-family', targetName: 'Trump Family', targetType: 'person',
+    amount_cents: 18_700_000_000, description: '$187M paid by Aryam to Trump entities for a secret 49% WLF stake',
   },
   {
-    source: 'wlf', sourceName: 'World Liberty Financial', sourceType: 'organization',
+    source: 'tahnoun', sourceName: 'Sheikh Tahnoun (UAE)', sourceType: 'person',
     target: 'witkoff', targetName: 'Witkoff Entities', targetType: 'person',
-    amount_cents: 3_100_000_000, description: '$31M+ to Witkoff-connected entities from Tahnoun deal',
+    amount_cents: 3_100_000_000, description: '$31M+ paid by Aryam to Witkoff-linked entities',
   },
   // $TRUMP memecoin royalties bypass WLF entirely
   {
@@ -87,27 +78,19 @@ const CURATED_FLOWS: Array<{
     target: 'trump-family', targetName: 'Trump Family', targetType: 'person',
     amount_cents: 63_500_000_000, description: '$635M in $TRUMP license royalties to CIC Digital (Trump 2025 disclosure)',
   },
-  // Witkoff side deal (column 2 → 3)
-  {
-    source: 'witkoff', sourceName: 'Witkoff Entities', sourceType: 'person',
-    target: 'qatar', targetName: 'Qatar', targetType: 'country',
-    amount_cents: 62_300_000_000, description: 'Sold Park Lane Hotel to Qatari Investment Authority',
-  },
 ];
 
-// Column assignments: 0=left (sources), 1=center (WLF), 2=right (recipients), 3=far right
+// Column assignments: 0=left (sources), 1=center (WLF), 2=right (recipients)
 const COLUMN_MAP: Record<string, number> = {
   tahnoun: 0,
-  mgx: 0,
   fff: 0,
   aqua1: 0,
   sun: 0,
+  dolomite: 0,
   wlf: 1,
   'trump-family': 2,
   'herro-folkman': 2,
-  dolomite: 2,
   witkoff: 2,
-  qatar: 3,
 };
 
 function buildSankeyData() {

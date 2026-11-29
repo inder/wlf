@@ -176,7 +176,7 @@ export default function Timeline({ events }: TimelineProps) {
           <p className="text-xs text-gray-400 leading-relaxed">
             <span className="text-red-400 font-semibold">Pattern:</span> Financial transactions (
             <span className="text-red-400">red</span>) consistently precede or follow political events (
-            <span className="text-blue-400">blue</span>). Sun invests $75M, his SEC case gets dropped.
+            <span className="text-blue-400">blue</span>). Sun invests $75M, the SEC moves to drop his case.
             Tahnoun buys 49% of WLF, his UAE firm G42 gets advanced AI chips. The timeline makes the quid pro quo structure
             impossible to ignore.
           </p>

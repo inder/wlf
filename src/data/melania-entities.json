@@ -23,7 +23,7 @@
     "slug": "hayden-davis",
     "name": "Hayden Davis",
     "type": "person",
-    "bio": "28-year-old Texas crypto entrepreneur and CEO of Kelsier Ventures. Deployed the $MELANIA token and admitted to sniping both $MELANIA and $LIBRA tokens — buying before public announcements for outsized profits. Later orchestrated the $LIBRA token scandal tied to Argentine President Milei. Court filings allege his team 'weaponized fame to disarm diligence' in a sprawling crypto conspiracy. In September 2026 a federal judge in New York dismissed the $LIBRA class action against Kelsier and Davis for lack of personal jurisdiction, with prejudice.",
+    "bio": "28-year-old Texas crypto entrepreneur and CEO of Kelsier Ventures. Deployed the $MELANIA token and admitted to sniping both $MELANIA and $LIBRA tokens — buying before public announcements for outsized profits. Later orchestrated the $LIBRA token scandal tied to Argentine President Milei. Court filings allege his team 'weaponized fame to disarm diligence' in a sprawling crypto conspiracy. In September 2026 a federal judge in New York dismissed the $LIBRA class action with prejudice: the RICO claims failed on the merits and the state-law claims against Kelsier and Davis were dismissed for lack of personal jurisdiction.",
     "role": "Token Deployer — CEO of Kelsier Ventures",
     "one_liner": "Deployed $MELANIA, admitted to sniping, also behind $LIBRA scandal",
     "photo_url": null
@@ -33,7 +33,7 @@
     "slug": "kelsier-ventures",
     "name": "Kelsier Ventures",
     "type": "company",
-    "bio": "Crypto firm led by Hayden Davis that deployed the $MELANIA token smart contract on Solana. Also deployed the controversial $LIBRA token for Argentine President Milei. Earned tens of millions in trading fees and sniping profits across both tokens. In September 2026 a federal judge in New York dismissed the $LIBRA class action against Kelsier and Davis for lack of personal jurisdiction, with prejudice.",
+    "bio": "Crypto firm led by Hayden Davis that deployed the $MELANIA token smart contract on Solana. Also deployed the controversial $LIBRA token for Argentine President Milei. Earned tens of millions in trading fees and sniping profits across both tokens. In September 2026 a federal judge in New York dismissed the $LIBRA class action with prejudice: the RICO claims failed on the merits and the state-law claims against Kelsier and Davis were dismissed for lack of personal jurisdiction.",
     "role": "Token Deployment Firm",
     "one_liner": "Deployed both $MELANIA and $LIBRA scandal tokens"
   },
@@ -70,7 +70,7 @@
     "slug": "bill-zanker",
     "name": "Bill Zanker",
     "type": "person",
-    "bio": "Operates Fight Fight Fight LLC, the entity that controls the $TRUMP memecoin. Longtime Trump business associate who co-wrote a book with Trump in 2008. Fight Fight Fight LLC and CIC Digital LLC (a Trump Organization affiliate) hold 80% of all $TRUMP tokens. Ran holder contests for a May 2025 dinner (top holder: Justin Sun), an April 2026 Mar-a-Lago event and a November 2026 dinner, for which only 130 wallets qualified. $TRUMP hit a record low of $0.729 on November 28, 2026, about 99% below its $73.43 peak. Subject of Senate inquiry letters from Warren, Schiff, Blumenthal.",
+    "bio": "Operates Fight Fight Fight LLC, the entity that controls the $TRUMP memecoin. Longtime Trump business associate who co-wrote a book with Trump ('Think Big and Kick Ass', 2007). Fight Fight Fight LLC and CIC Digital LLC (a Trump Organization affiliate) hold 80% of all $TRUMP tokens. Ran holder contests for a May 2025 dinner (top holder: Justin Sun), an April 2026 Mar-a-Lago event and a November 2026 dinner, for which only 130 wallets qualified. $TRUMP hit a record low of $0.729 on November 28, 2026, about 99% below its $73.43 peak. Subject of Senate inquiry letters from Warren, Schiff, Blumenthal.",
     "role": "Operator of $TRUMP — Connected to $MELANIA launch",
     "one_liner": "Helped launch BOTH Trump family memecoins",
     "photo_url": null
@@ -98,7 +98,7 @@
     "slug": "donald-trump",
     "name": "Donald Trump",
     "type": "person",
-    "bio": "45th and 47th President of the United States. Named 'Chief Crypto Advocate' of World Liberty Financial. His family's DT Marks DEFI LLC received 22.5 billion WLFI tokens and is entitled to 75% of WLF's token-sale revenue; the family's equity stake in WLF was reported at about 38% in August 2026. $187 million from Sheikh Tahnoun's secret $500M WLF stake went to Trump family entities. His 2025 financial disclosure (June 2026) reported about $635M in $TRUMP license royalties via CIC Digital and more than $500M from WLF token sales — at least $1.2–1.4 billion in crypto income (AP, Bloomberg). Pardoned Binance founder CZ in October 2025.",
+    "bio": "45th and 47th President of the United States. Named 'Chief Crypto Advocate' of World Liberty Financial. His family's DT Marks DEFI LLC received 22.5 billion WLFI tokens and is entitled to 75% of WLF's token-sale revenue; the family's equity stake in WLF was reported at about 38% in August 2026. $187 million from Sheikh Tahnoun's secret $500M WLF stake went to Trump family entities. His 2025 financial disclosure (June 2026) reported about $635M in $TRUMP license royalties via CIC Digital and more than $594M from WLF — at least $1.2 billion in crypto income per Bloomberg Law, about $1.4 billion per Al Jazeera. Pardoned Binance founder CZ in October 2025.",
     "role": "47th President — Chief Crypto Advocate",
     "one_liner": "$1B+ combined family crypto extraction",
     "photo_url": "/photos/donald-trump.jpg"

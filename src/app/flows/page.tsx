@@ -15,13 +15,13 @@ const SankeyDiagram = dynamic(() => import('@/components/SankeyDiagram'), {
 });
 
 const KEY_FLOWS = [
-  { from: 'Tahnoun (UAE)', to: 'WLF', amount: 50000000000, color: '#ef4444' },
-  { from: 'MGX', to: 'WLF (USD1)', amount: 200000000000, color: '#dc2626' },
-  { from: 'FFF ($TRUMP)', to: 'WLF', amount: 35000000000, color: '#f87171' },
-  { from: 'WLF', to: 'Trump Family', amount: 18700000000, color: '#b91c1c' },
+  { from: 'FFF ($TRUMP)', to: 'Trump Family', amount: 63500000000, color: '#dc2626' },
+  { from: 'WLF', to: 'Trump Family', amount: 50000000000, color: '#b91c1c' },
+  { from: 'Tahnoun (UAE)', to: 'Trump Family', amount: 18700000000, color: '#ef4444' },
+  { from: 'Aqua 1', to: 'WLF', amount: 10000000000, color: '#f87171' },
   { from: 'Justin Sun', to: 'WLF', amount: 7500000000, color: '#f87171' },
-  { from: 'WLF', to: 'Dolomite', amount: 7500000000, color: '#ef4444' },
-  { from: 'Witkoff Group', to: 'Qatar', amount: 62300000000, color: '#dc2626' },
+  { from: 'Dolomite (loan)', to: 'WLF', amount: 7500000000, color: '#ef4444' },
+  { from: 'Tahnoun (UAE)', to: 'Witkoff entities', amount: 3100000000, color: '#ef4444' },
 ];
 
 export default function FlowsPage() {

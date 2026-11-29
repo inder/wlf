@@ -172,19 +172,6 @@
     ]
   },
   {
-    "id": "mr-15",
-    "source_id": "m-kelsier",
-    "target_id": "m-libra-token",
-    "type": "criminal",
-    "claim_type": "alleged",
-    "description": "$LIBRA class action dismissed with prejudice (Sept 29 2026); bid to add $MELANIA claims denied",
-    "date_start": "2026-09-29",
-    "date_precision": "day",
-    "source_ids": [
-      "ms-8"
-    ]
-  },
-  {
     "id": "mr-16",
     "source_id": "o-fff",
     "target_id": "e-donald-trump",
