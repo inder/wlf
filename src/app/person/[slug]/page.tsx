@@ -26,6 +26,13 @@ export async function generateMetadata({
     openGraph: {
       title: `${entity.name} — WLF Investigation`,
       description: entity.one_liner,
+      images: ['/opengraph-image'],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: `${entity.name} — WLF Investigation`,
+      description: entity.one_liner,
+      images: ['/opengraph-image'],
     },
   };
 }

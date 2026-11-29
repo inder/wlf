@@ -13,29 +13,21 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.trumpcorrupti.one"),
   title: "WLF Investigation — Follow the Money",
   description:
     "Interactive investigation mapping the people, money flows, and foreign government connections behind Trump's World Liberty Financial and $TRUMP coin.",
   openGraph: {
     title: "WLF Investigation — Follow the Money",
     description:
-      "Who are the people behind Trump's crypto empire? Explore the network.",
+      "WLFI is down ~95% from its peak. Map the people, money flows, and foreign governments behind Trump's crypto empire - every claim sourced.",
     type: "website",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 2000,
-        height: 1530,
-        alt: "Network graph showing financial connections between Trump, foreign governments, and World Liberty Financial",
-      },
-    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "WLF Investigation — Follow the Money",
     description:
       "Interactive investigation mapping the people, money flows, and foreign government connections behind Trump's crypto empire.",
-    images: ["/og-image.png"],
   },
 };
 
